@@ -1,0 +1,5 @@
+Before selecting an option, check:
+1. What decision does the original question request?
+2. Which case-specific conditions are stated or legitimately inferable?
+3. Does a genuinely necessary missing condition prevent that decision?
+4. Is the answer determinable but absent from the substantive options?

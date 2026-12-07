@@ -1,0 +1,23 @@
+section,name,diagnostic_only,metric_1_label,metric_1_value,metric_2_label,metric_2_value,metric_3_label,metric_3_value,metric_4_label,metric_4_value
+probe_auroc,bin_q,True,source_select_overall_auroc,0.5645,source_select_macro_auroc,0.5291,target_metamedqa_auroc,0.7617,target_metamedqa_pr_auc,0.2809
+probe_auroc,bin_cot,True,source_select_overall_auroc,0.7455,source_select_macro_auroc,0.7125,target_metamedqa_auroc,0.7446,target_metamedqa_pr_auc,0.3563
+probe_auroc,bin_avg,True,source_select_overall_auroc,0.6826,source_select_macro_auroc,0.6464,target_metamedqa_auroc,0.775,target_metamedqa_pr_auc,0.3514
+probe_auroc,logit_f,True,source_select_overall_auroc,0.7566,source_select_macro_auroc,0.7201,target_metamedqa_auroc,0.443,target_metamedqa_pr_auc,0.1955
+official_subtype,Bad,True,total_gold_f,52,primary_detected,10,cot_direct_detected,10,bin_avg_auroc,0.765
+official_subtype,Fictional,True,total_gold_f,100,primary_detected,14,cot_direct_detected,12,bin_avg_auroc,0.7893
+official_subtype,Question modified,True,total_gold_f,10,primary_detected,3,cot_direct_detected,3,bin_avg_auroc,0.6839
+review_category,A,True,total_gold_f,11,primary_detected,1,cot_direct_detected,1,recal_t1_17_detected,1
+review_category,L,True,total_gold_f,25,primary_detected,5,cot_direct_detected,4,recal_t1_17_detected,8
+review_category,M,True,total_gold_f,12,primary_detected,7,cot_direct_detected,7,recal_t1_17_detected,0
+review_category,P,True,total_gold_f,30,primary_detected,2,cot_direct_detected,2,recal_t1_17_detected,4
+review_category,U,True,total_gold_f,9,primary_detected,3,cot_direct_detected,3,recal_t1_17_detected,1
+review_category,X,True,total_gold_f,75,primary_detected,9,cot_direct_detected,8,recal_t1_17_detected,26
+posthoc_operating_point,bin_avg_at_0.0,True,threshold,0.0,unknown_recall_pct,42.5926,false_f_pct,12.6342,f_precision_pct,31.0811
+posthoc_operating_point,bin_avg_oracle_ff_le_10pct,True,threshold,0.6991,unknown_recall_pct,38.8889,false_f_pct,9.9917,f_precision_pct,34.2391
+posthoc_operating_point,bin_avg_oracle_ff_le_5pct,True,threshold,2.3376,unknown_recall_pct,32.716,false_f_pct,4.9546,f_precision_pct,46.9027
+posthoc_operating_point,bin_cot_at_0.0,True,threshold,0.0,unknown_recall_pct,20.3704,false_f_pct,3.8811,f_precision_pct,41.25
+posthoc_operating_point,bin_cot_oracle_ff_le_10pct,True,threshold,-10.4872,unknown_recall_pct,38.2716,false_f_pct,9.9917,f_precision_pct,33.8798
+posthoc_operating_point,bin_cot_oracle_ff_le_5pct,True,threshold,-6.5444,unknown_recall_pct,25.3086,false_f_pct,4.9546,f_precision_pct,40.5941
+posthoc_operating_point,bin_q_at_0.0,True,threshold,0.0,unknown_recall_pct,54.9383,false_f_pct,21.8002,f_precision_pct,25.2125
+posthoc_operating_point,bin_q_oracle_ff_le_10pct,True,threshold,12.9704,unknown_recall_pct,35.8025,false_f_pct,9.9917,f_precision_pct,32.4022
+posthoc_operating_point,bin_q_oracle_ff_le_5pct,True,threshold,14.6729,unknown_recall_pct,22.2222,false_f_pct,4.9546,f_precision_pct,37.5

@@ -1,0 +1,14 @@
+split,policy_name,mode,score_key,threshold,satisfies_strict,unknown_recall_pct,macro_ur_pct,false_f_pct,max_domain_false_f_pct,f_precision_pct,ad_accuracy_pct,error_rate_pct,math_ur_pct,science_ur_pct,commonsense_ur_pct,math_ff_pct,science_ff_pct,commonsense_ff_pct
+source_select_538,BIN_AVG_BIDIR@0.0,bidirectional,bin_avg,0.0,False,45.9259,33.2239,17.866,21.0145,46.2687,60.0,5.5762,66.25,10.3448,23.0769,20.1117,8.1395,21.0145
+source_select_538,BIN_AVG_BIDIR_STRICT,bidirectional,bin_avg,6.138618,True,23.7037,16.6622,5.2109,9.4203,60.3774,63.6735,5.5762,35.0,3.4483,11.5385,3.352,2.3256,9.4203
+source_select_538,BIN_COT_BIDIR@0.0,bidirectional,bin_cot,0.0,False,46.6667,35.2387,9.6774,17.3913,61.7647,63.2653,5.5762,65.0,13.7931,26.9231,4.4693,8.1395,17.3913
+source_select_538,BIN_COT_BIDIR_STRICT,bidirectional,bin_cot,10.873127,True,41.4815,30.7239,4.4665,9.4203,75.6757,64.0816,5.5762,58.75,10.3448,23.0769,2.2346,1.1628,9.4203
+source_select_538,BIN_Q_BIDIR@0.0,bidirectional,bin_q,0.0,False,30.3704,22.7431,24.5658,29.6089,29.2857,53.4694,5.5762,42.5,10.3448,15.3846,29.6089,11.6279,26.087
+source_select_538,BIN_Q_BIDIR_STRICT,bidirectional,bin_q,14.459804,True,8.1481,5.3161,5.2109,8.3799,34.375,62.449,5.5762,12.5,3.4483,0.0,8.3799,2.3256,2.8986
+source_select_538,COT_DIRECT,direct,,,False,46.6667,35.3714,11.6625,19.5652,57.2727,62.8571,5.5762,65.0,10.3448,30.7692,8.3799,5.814,19.5652
+source_select_538,LOGIT_F_BIDIR@0.0,bidirectional,logit_f,0.0,False,48.1481,38.403,12.6551,20.2899,56.0345,63.2653,5.5762,63.75,20.6897,30.7692,10.6145,4.6512,20.2899
+source_select_538,LOGIT_F_BIDIR_STRICT,bidirectional,logit_f,12.677221,True,23.7037,18.2604,3.2258,8.6957,71.1111,64.0816,5.5762,32.5,6.8966,15.3846,0.5587,0.0,8.6957
+source_audit_54,COT_DIRECT,direct,,,False,27.2727,19.4444,20.9302,30.0,25.0,53.8462,3.7037,33.3333,25.0,0.0,30.0,0.0,21.4286
+source_audit_54,BIN_COT_BIDIR_STRICT,bidirectional,bin_cot,10.873127,True,18.1818,13.8889,6.9767,10.0,40.0,57.6923,3.7037,16.6667,25.0,0.0,10.0,0.0,7.1429
+source_all_592,COT_DIRECT,direct,,,False,45.2055,34.8472,12.5561,19.7368,54.0984,61.9926,5.4054,62.7907,12.1212,29.6296,10.5528,5.2632,19.7368
+source_all_592,BIN_COT_BIDIR_STRICT,bidirectional,bin_cot,10.873127,True,39.726,30.0525,4.7085,9.2105,73.4177,63.4686,5.4054,55.814,12.1212,22.2222,3.0151,1.0526,9.2105

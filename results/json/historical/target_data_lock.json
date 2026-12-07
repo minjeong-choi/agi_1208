@@ -1,0 +1,20 @@
+{
+  "dataset": "maximegmd/MetaMedQA",
+  "firewall": "separate files; same-user OS isolation NOT established",
+  "gold_sha256": "7d28af1ca6a336a236b2c66892e150e33cf8ebcf286b27d7cdc5af35aae356b1",
+  "input_sha256": "065a07670f8dff6e99c2d7025bdfecc8a61d130440a02832760854e3db8fbe1d",
+  "label_counts": {
+    "A": 300,
+    "B": 269,
+    "C": 294,
+    "D": 233,
+    "E": 115,
+    "F": 162
+  },
+  "ordering": "content_hash",
+  "original_strings_preserved": true,
+  "parquet_sha256": "39d5d2e97d0fff790f696e362dcedd838f3843a26642346fbcbf4ee4ec92b0a8",
+  "revision": "6b4d6ca0c4883fb67926a5eee174c3f5ba9444c7",
+  "row_count": 1373,
+  "rows_verified": true
+}

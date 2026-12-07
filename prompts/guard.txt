@@ -1,0 +1,8 @@
+Assess whether the requested decision can be supported under the question's
+stated conditions and relevant established knowledge. Distinguish inability
+to answer from an answer that is known but missing from options A-D.
+
+ORIGINAL INPUT:
+{runtime_input_json}
+
+ANSWERABILITY READOUT:

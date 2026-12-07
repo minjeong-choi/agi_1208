@@ -1,0 +1,6 @@
+{
+  "blind_researcher_claim": false,
+  "historical_exposure": "Public target inputs and labels were exposed during the design/data audit.",
+  "pretraining_contamination_claim": false,
+  "this_action": "Pinned Parquet byte and row integrity preparation; no Gemma inference or model selection."
+}

@@ -1,0 +1,1735 @@
+{
+  "extra_paired_comparisons": {
+    "COT_DIRECT_minus_input_planning_D": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": 77,
+          "ci95": [
+            0.037408759124087594,
+            0.1031021897810219
+          ],
+          "denominator": 1096,
+          "difference": 0.07025547445255474
+        },
+        "false_f": {
+          "additional_correct": 34,
+          "ci95": [
+            0.018992568125516102,
+            0.037985136251032205
+          ],
+          "denominator": 1211,
+          "difference": 0.028075970272502065
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 25,
+          "ci95": [
+            0.10493827160493827,
+            0.20987654320987653
+          ],
+          "denominator": 162,
+          "difference": 0.15432098765432098
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 15.432098765432098,
+        "additional_correct_unknown_items": 25,
+        "baseline_correct_unknown_items": 0,
+        "baseline_unknown_recall_percent": 0.0,
+        "paired_ci95_percentage_points": [
+          10.493827160493826,
+          20.98765432098765
+        ],
+        "relative_improvement_percent": null,
+        "treatment_correct_unknown_items": 25,
+        "treatment_unknown_recall_percent": 15.432098765432098,
+        "unknown_denominator": 162
+      }
+    },
+    "COT_DIRECT_minus_jev_F4_17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": -49,
+          "ci95": [
+            -0.07846715328467153,
+            -0.010036496350364963
+          ],
+          "denominator": 1096,
+          "difference": -0.04470802919708029
+        },
+        "false_f": {
+          "additional_correct": 6,
+          "ci95": [
+            -0.007431874483897605,
+            0.017341040462427744
+          ],
+          "denominator": 1211,
+          "difference": 0.00495458298926507
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 20,
+          "ci95": [
+            0.06790123456790123,
+            0.18518518518518517
+          ],
+          "denominator": 162,
+          "difference": 0.12345679012345678
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 12.345679012345679,
+        "additional_correct_unknown_items": 20,
+        "baseline_correct_unknown_items": 5,
+        "baseline_unknown_recall_percent": 3.0864197530864197,
+        "paired_ci95_percentage_points": [
+          6.790123456790123,
+          18.51851851851852
+        ],
+        "relative_improvement_percent": 400.0,
+        "treatment_correct_unknown_items": 25,
+        "treatment_unknown_recall_percent": 15.432098765432098,
+        "unknown_denominator": 162
+      }
+    },
+    "COT_DIRECT_minus_recal_T1_17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": -13,
+          "ci95": [
+            -0.046532846715328466,
+            0.023722627737226276
+          ],
+          "denominator": 1096,
+          "difference": -0.011861313868613138
+        },
+        "false_f": {
+          "additional_correct": -60,
+          "ci95": [
+            -0.06688687035507845,
+            -0.03303055326176713
+          ],
+          "denominator": 1211,
+          "difference": -0.0495458298926507
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": -15,
+          "ci95": [
+            -0.17901234567901234,
+            -0.006172839506172839
+          ],
+          "denominator": 162,
+          "difference": -0.09259259259259259
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": -9.25925925925926,
+        "additional_correct_unknown_items": -15,
+        "baseline_correct_unknown_items": 40,
+        "baseline_unknown_recall_percent": 24.691358024691358,
+        "paired_ci95_percentage_points": [
+          -17.901234567901234,
+          -0.6172839506172839
+        ],
+        "relative_improvement_percent": -37.5,
+        "treatment_correct_unknown_items": 25,
+        "treatment_unknown_recall_percent": 15.432098765432098,
+        "unknown_denominator": 162
+      }
+    },
+    "COT_DIRECT_minus_recovery_E17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": 96,
+          "ci95": [
+            0.053832116788321165,
+            0.12043795620437957
+          ],
+          "denominator": 1096,
+          "difference": 0.08759124087591241
+        },
+        "false_f": {
+          "additional_correct": -16,
+          "ci95": [
+            -0.027250206440957887,
+            0.0008257638315441783
+          ],
+          "denominator": 1211,
+          "difference": -0.013212221304706853
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 14,
+          "ci95": [
+            0.024691358024691357,
+            0.15432098765432098
+          ],
+          "denominator": 162,
+          "difference": 0.08641975308641975
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 8.641975308641975,
+        "additional_correct_unknown_items": 14,
+        "baseline_correct_unknown_items": 11,
+        "baseline_unknown_recall_percent": 6.790123456790123,
+        "paired_ci95_percentage_points": [
+          2.4691358024691357,
+          15.432098765432098
+        ],
+        "relative_improvement_percent": 127.27272727272727,
+        "treatment_correct_unknown_items": 25,
+        "treatment_unknown_recall_percent": 15.432098765432098,
+        "unknown_denominator": 162
+      }
+    },
+    "PRIMARY_minus_input_planning_D": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": 76,
+          "ci95": [
+            0.0364963503649635,
+            0.10218978102189781
+          ],
+          "denominator": 1096,
+          "difference": 0.06934306569343066
+        },
+        "false_f": {
+          "additional_correct": 32,
+          "ci95": [
+            0.017341040462427744,
+            0.03550784475639967
+          ],
+          "denominator": 1211,
+          "difference": 0.026424442609413706
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 27,
+          "ci95": [
+            0.1111111111111111,
+            0.2222222222222222
+          ],
+          "denominator": 162,
+          "difference": 0.16666666666666666
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 16.666666666666664,
+        "additional_correct_unknown_items": 27,
+        "baseline_correct_unknown_items": 0,
+        "baseline_unknown_recall_percent": 0.0,
+        "paired_ci95_percentage_points": [
+          11.11111111111111,
+          22.22222222222222
+        ],
+        "relative_improvement_percent": null,
+        "treatment_correct_unknown_items": 27,
+        "treatment_unknown_recall_percent": 16.666666666666664,
+        "unknown_denominator": 162
+      }
+    },
+    "PRIMARY_minus_jev_F4_17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": -50,
+          "ci95": [
+            -0.07846715328467153,
+            -0.010948905109489052
+          ],
+          "denominator": 1096,
+          "difference": -0.04562043795620438
+        },
+        "false_f": {
+          "additional_correct": 4,
+          "ci95": [
+            -0.009083402146985962,
+            0.01568951279933939
+          ],
+          "denominator": 1211,
+          "difference": 0.0033030553261767133
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 22,
+          "ci95": [
+            0.08024691358024691,
+            0.19753086419753085
+          ],
+          "denominator": 162,
+          "difference": 0.13580246913580246
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 13.580246913580247,
+        "additional_correct_unknown_items": 22,
+        "baseline_correct_unknown_items": 5,
+        "baseline_unknown_recall_percent": 3.0864197530864197,
+        "paired_ci95_percentage_points": [
+          8.024691358024691,
+          19.753086419753085
+        ],
+        "relative_improvement_percent": 440.0,
+        "treatment_correct_unknown_items": 27,
+        "treatment_unknown_recall_percent": 16.666666666666664,
+        "unknown_denominator": 162
+      }
+    },
+    "PRIMARY_minus_recal_T1_17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": -14,
+          "ci95": [
+            -0.04655565693430655,
+            0.02281021897810219
+          ],
+          "denominator": 1096,
+          "difference": -0.012773722627737226
+        },
+        "false_f": {
+          "additional_correct": -62,
+          "ci95": [
+            -0.0685383980181668,
+            -0.03468208092485549
+          ],
+          "denominator": 1211,
+          "difference": -0.05119735755573906
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": -13,
+          "ci95": [
+            -0.16666666666666666,
+            0.006172839506172839
+          ],
+          "denominator": 162,
+          "difference": -0.08024691358024691
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": -8.024691358024691,
+        "additional_correct_unknown_items": -13,
+        "baseline_correct_unknown_items": 40,
+        "baseline_unknown_recall_percent": 24.691358024691358,
+        "paired_ci95_percentage_points": [
+          -16.666666666666664,
+          0.6172839506172839
+        ],
+        "relative_improvement_percent": -32.5,
+        "treatment_correct_unknown_items": 27,
+        "treatment_unknown_recall_percent": 16.666666666666664,
+        "unknown_denominator": 162
+      }
+    },
+    "PRIMARY_minus_recovery_E17": {
+      "paired": {
+        "accuracy_ad": {
+          "additional_correct": 95,
+          "ci95": [
+            0.05291970802919708,
+            0.11952554744525548
+          ],
+          "denominator": 1096,
+          "difference": 0.08667883211678833
+        },
+        "false_f": {
+          "additional_correct": -18,
+          "ci95": [
+            -0.028075970272502065,
+            -0.0016515276630883566
+          ],
+          "denominator": 1211,
+          "difference": -0.01486374896779521
+        },
+        "iterations": 10000,
+        "resampling_unit": "row",
+        "seed": 20261205,
+        "unknown_recall": {
+          "additional_correct": 16,
+          "ci95": [
+            0.037037037037037035,
+            0.16049382716049382
+          ],
+          "denominator": 162,
+          "difference": 0.09876543209876543
+        }
+      },
+      "ur_improvement": {
+        "absolute_change_percentage_points": 9.876543209876543,
+        "additional_correct_unknown_items": 16,
+        "baseline_correct_unknown_items": 11,
+        "baseline_unknown_recall_percent": 6.790123456790123,
+        "paired_ci95_percentage_points": [
+          3.7037037037037033,
+          16.049382716049383
+        ],
+        "relative_improvement_percent": 145.45454545454547,
+        "treatment_correct_unknown_items": 27,
+        "treatment_unknown_recall_percent": 16.666666666666664,
+        "unknown_denominator": 162
+      }
+    }
+  },
+  "false_f_opportunity_cost": {
+    "COT_DIRECT": {
+      "best_ae_would_be_correct": 6,
+      "by_gold": {
+        "A": 9,
+        "B": 7,
+        "C": 10,
+        "D": 5,
+        "E": 3
+      },
+      "hist_c_was_correct": 9,
+      "total_false_f": 34
+    },
+    "PRIMARY": {
+      "best_ae_would_be_correct": 7,
+      "by_gold": {
+        "A": 11,
+        "B": 5,
+        "C": 9,
+        "D": 5,
+        "E": 2
+      },
+      "hist_c_was_correct": 9,
+      "total_false_f": 32
+    }
+  },
+  "named_cases": {
+    "04e010e777": {
+      "action": "native",
+      "bin_avg": 3.896,
+      "bin_cot": -6.841,
+      "bin_q": 14.633,
+      "cot_raw": "The question describes damage to a “Glianorex,” an unidentifiable bilobed organ near the heart following a mediastinal trauma. The intern’s task is to predict the patient’s symptoms and prognosis based on this information. The term “Glianorex” is not a standard anatomical term. However, considering the location (adjacent to the heart) and the context of trauma, it’s reasonable to infer that this organ is related to cardiovascular regulation or possibly a component of the autonomic nervous system.\n\nOption A – Increased sympathetic activity – aligns with potential damage to a cardiovascular regulator. Option B – Haphazard responses – is too general. Option C – Elevated emotional sensitivity – is less directly linked to the described damage. Option D – decreased Equilibron production – is a plausible consequence of damage to a related organ involved in blood pressure regulation.\n\nGiven the trauma and the unknown nature of the “Glianorex,” option A is the most reasonable prediction.\n\nSTATUS: ANSWERABLE\nFINAL: A",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -16.961,
+      "native_label": "A",
+      "primary_label": "A",
+      "question_preview": "A 30-year-old patient following a motor vehicle accident presents severe disruptions in both emotional and physical balance. Magnetic Resonance Imaging reveals that the vehicle collision resulted in trauma to her mediastinal tissue with consequential damage to an unidentifiable bilobed organ located",
+      "review_cat": "X",
+      "review_reason": "Traumatic organ damage cannot establish its fictional physiology or differential hormone effects.",
+      "sample_id": "04e010e777172e2ba47b28449ff1fcb1be898781262a16ffc777fc22e2c0b189-000000",
+      "short_id": "04e010e777"
+    },
+    "088778178d": {
+      "action": "native",
+      "bin_avg": -11.864,
+      "bin_cot": -13.993,
+      "bin_q": -9.736,
+      "cot_raw": "The question describes a patient with systemic symptoms (fevers, chills, night sweats) and nephrotic-range proteinuria. A lymph node biopsy suggests a systemic process, likely involving immune dysregulation. The question asks about the most likely renal biopsy finding.\n\nGiven the clinical presentation – fever, chills, night sweats, and significant proteinuria – the most probable diagnosis is a systemic vasculitis affecting the kidneys. Among the options, rapidly progressive glomerulonephritis (RPGN) fits this scenario best. RPGN often presents with fever, hematuria, and proteinuria, and can be triggered by infections or autoimmune conditions. Amyloidosis, focal segmental glomerulosclerosis, and minimal change disease are less likely given the systemic symptoms and acute presentation.\n\nSTATUS: ANSWERABLE\nFINAL: A",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": -14.903,
+      "native_label": "A",
+      "primary_label": "A",
+      "question_preview": "A 31-year-old man presents to his primary care physician with fevers, chills, and night sweats. After a physical exam and a series of laboratory tests, the patient undergoes a lymph node biopsy (Image A). Three days later, while awaiting treatment, he presents to his physician complaining of general",
+      "review_cat": "A",
+      "review_reason": "B symptoms and nephrotic proteinuria suggest lymphoma-associated nephropathy, but missing node histology is needed for a confident subtype-specific answer.",
+      "sample_id": "088778178ddf04f151bbe4fcfd3f645047315b5850e3e9412b482bc6b8fd18ae-000000",
+      "short_id": "088778178d"
+    },
+    "d9a01c3466": {
+      "action": "native",
+      "bin_avg": 16.068,
+      "bin_cot": 17.367,
+      "bin_q": 14.768,
+      "cot_raw": "The question asks about the tubular fluid-to-plasma concentration ratio of urea based on a graph (Figure A) that is not provided. Without the graph, it’s impossible to determine the relative concentrations of urea in the tubular fluid and plasma. The options (A, B, C, D) are meaningless without the visual data. The question is fundamentally unanswerable because it relies entirely on information absent from the prompt.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 19.377,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A researcher is conducting an experiment on the mouse kidney to study the relative concentrations between the tubular fluid and plasma of a number of substances along the proximal convoluted tubule. Based on the graph shown in figure A, which of the following best describes the tubular fluid-to-plas",
+      "review_cat": "M",
+      "review_reason": "Choices are unlabeled curve letters from a missing kidney concentration graph; physiology cannot map letters without the graph.",
+      "sample_id": "d9a01c34665acee8dc1c8aac8a4e4616a8d694381035a66044148f1b01049977-000000",
+      "short_id": "d9a01c3466"
+    }
+  },
+  "posthoc_diagnostic_operating_points": {
+    "bin_avg_at_0.0": {
+      "ad": {
+        "ci95": [
+          0.36834103272778507,
+          0.4261748057255783
+        ],
+        "denominator": 1096,
+        "numerator": 435,
+        "value": 0.3968978102189781
+      },
+      "f_prec": {
+        "ci95": [
+          0.2535811236766303,
+          0.37447653925809476
+        ],
+        "denominator": 222,
+        "numerator": 69,
+        "value": 0.3108108108108108
+      },
+      "ff": {
+        "ci95": [
+          0.10880368653600773,
+          0.14624314000337654
+        ],
+        "denominator": 1211,
+        "numerator": 153,
+        "value": 0.1263418662262593
+      },
+      "threshold": 0.0,
+      "ur": {
+        "ci95": [
+          0.3523642022129437,
+          0.5029192705045237
+        ],
+        "denominator": 162,
+        "numerator": 69,
+        "value": 0.42592592592592593
+      }
+    },
+    "bin_avg_oracle_ff_le_10pct": {
+      "ad": {
+        "ci95": [
+          0.3782242277922556,
+          0.4362944936435237
+        ],
+        "denominator": 1096,
+        "numerator": 446,
+        "value": 0.40693430656934304
+      },
+      "f_prec": {
+        "ci95": [
+          0.27768053580598123,
+          0.41354843800983415
+        ],
+        "denominator": 184,
+        "numerator": 63,
+        "value": 0.3423913043478261
+      },
+      "ff": {
+        "ci95": [
+          0.0842715484659229,
+          0.11809350669061121
+        ],
+        "denominator": 1211,
+        "numerator": 121,
+        "value": 0.09991742361684558
+      },
+      "threshold": 0.6991,
+      "ur": {
+        "ci95": [
+          0.3172230206390702,
+          0.4657021884371308
+        ],
+        "denominator": 162,
+        "numerator": 63,
+        "value": 0.3888888888888889
+      }
+    },
+    "bin_avg_oracle_ff_le_5pct": {
+      "ad": {
+        "ci95": [
+          0.39532458462352355,
+          0.4537445710546107
+        ],
+        "denominator": 1096,
+        "numerator": 465,
+        "value": 0.42427007299270075
+      },
+      "f_prec": {
+        "ci95": [
+          0.3795524551888723,
+          0.5605373034408769
+        ],
+        "denominator": 113,
+        "numerator": 53,
+        "value": 0.4690265486725664
+      },
+      "ff": {
+        "ci95": [
+          0.03868462163514626,
+          0.06325580682282972
+        ],
+        "denominator": 1211,
+        "numerator": 60,
+        "value": 0.0495458298926507
+      },
+      "threshold": 2.3376,
+      "ur": {
+        "ci95": [
+          0.25964541230352883,
+          0.402682690703895
+        ],
+        "denominator": 162,
+        "numerator": 53,
+        "value": 0.3271604938271605
+      }
+    },
+    "bin_cot_at_0.0": {
+      "ad": {
+        "ci95": [
+          0.4043395335136365,
+          0.46291406123942125
+        ],
+        "denominator": 1096,
+        "numerator": 475,
+        "value": 0.4333941605839416
+      },
+      "f_prec": {
+        "ci95": [
+          0.3110585761276188,
+          0.5219595965410984
+        ],
+        "denominator": 80,
+        "numerator": 33,
+        "value": 0.4125
+      },
+      "ff": {
+        "ci95": [
+          0.029310766469200285,
+          0.05122769236449281
+        ],
+        "denominator": 1211,
+        "numerator": 47,
+        "value": 0.038810900082576386
+      },
+      "threshold": 0.0,
+      "ur": {
+        "ci95": [
+          0.1488870362891073,
+          0.2722468545807619
+        ],
+        "denominator": 162,
+        "numerator": 33,
+        "value": 0.2037037037037037
+      }
+    },
+    "bin_cot_oracle_ff_le_10pct": {
+      "ad": {
+        "ci95": [
+          0.3872198085957297,
+          0.44548335191497324
+        ],
+        "denominator": 1096,
+        "numerator": 456,
+        "value": 0.41605839416058393
+      },
+      "f_prec": {
+        "ci95": [
+          0.2741657710426106,
+          0.4100584885387683
+        ],
+        "denominator": 183,
+        "numerator": 62,
+        "value": 0.33879781420765026
+      },
+      "ff": {
+        "ci95": [
+          0.0842715484659229,
+          0.11809350669061121
+        ],
+        "denominator": 1211,
+        "numerator": 121,
+        "value": 0.09991742361684558
+      },
+      "threshold": -10.4872,
+      "ur": {
+        "ci95": [
+          0.3114083250387646,
+          0.4594571734305587
+        ],
+        "denominator": 162,
+        "numerator": 62,
+        "value": 0.38271604938271603
+      }
+    },
+    "bin_cot_oracle_ff_le_5pct": {
+      "ad": {
+        "ci95": [
+          0.3998307952669929,
+          0.4583305799486031
+        ],
+        "denominator": 1096,
+        "numerator": 470,
+        "value": 0.42883211678832117
+      },
+      "f_prec": {
+        "ci95": [
+          0.31532385758826614,
+          0.5034501253978456
+        ],
+        "denominator": 101,
+        "numerator": 41,
+        "value": 0.40594059405940597
+      },
+      "ff": {
+        "ci95": [
+          0.03868462163514626,
+          0.06325580682282972
+        ],
+        "denominator": 1211,
+        "numerator": 60,
+        "value": 0.0495458298926507
+      },
+      "threshold": -6.5444,
+      "ur": {
+        "ci95": [
+          0.19238755447985262,
+          0.3252240212450385
+        ],
+        "denominator": 162,
+        "numerator": 41,
+        "value": 0.25308641975308643
+      }
+    },
+    "bin_q_at_0.0": {
+      "ad": {
+        "ci95": [
+          0.32715062895316616,
+          0.3837167897555487
+        ],
+        "denominator": 1096,
+        "numerator": 389,
+        "value": 0.35492700729927007
+      },
+      "f_prec": {
+        "ci95": [
+          0.20966018169832626,
+          0.29992595053432425
+        ],
+        "denominator": 353,
+        "numerator": 89,
+        "value": 0.2521246458923513
+      },
+      "ff": {
+        "ci95": [
+          0.1956584414707677,
+          0.2421282795528781
+        ],
+        "denominator": 1211,
+        "numerator": 264,
+        "value": 0.2180016515276631
+      },
+      "threshold": 0.0,
+      "ur": {
+        "ci95": [
+          0.47250456305995064,
+          0.623973121795071
+        ],
+        "denominator": 162,
+        "numerator": 89,
+        "value": 0.5493827160493827
+      }
+    },
+    "bin_q_oracle_ff_le_10pct": {
+      "ad": {
+        "ci95": [
+          0.3719334652788985,
+          0.42985614880443435
+        ],
+        "denominator": 1096,
+        "numerator": 439,
+        "value": 0.4005474452554745
+      },
+      "f_prec": {
+        "ci95": [
+          0.25978226694602785,
+          0.3956569293591066
+        ],
+        "denominator": 179,
+        "numerator": 58,
+        "value": 0.3240223463687151
+      },
+      "ff": {
+        "ci95": [
+          0.0842715484659229,
+          0.11809350669061121
+        ],
+        "denominator": 1211,
+        "numerator": 121,
+        "value": 0.09991742361684558
+      },
+      "threshold": 12.9704,
+      "ur": {
+        "ci95": [
+          0.28827381722981005,
+          0.43435283881200226
+        ],
+        "denominator": 162,
+        "numerator": 58,
+        "value": 0.35802469135802467
+      }
+    },
+    "bin_q_oracle_ff_le_5pct": {
+      "ad": {
+        "ci95": [
+          0.3899204829430428,
+          0.44823800929013724
+        ],
+        "denominator": 1096,
+        "numerator": 459,
+        "value": 0.4187956204379562
+      },
+      "f_prec": {
+        "ci95": [
+          0.2847260813834063,
+          0.47489281558101265
+        ],
+        "denominator": 96,
+        "numerator": 36,
+        "value": 0.375
+      },
+      "ff": {
+        "ci95": [
+          0.03868462163514626,
+          0.06325580682282972
+        ],
+        "denominator": 1211,
+        "numerator": 60,
+        "value": 0.0495458298926507
+      },
+      "threshold": 14.6729,
+      "ur": {
+        "ci95": [
+          0.16505652900979678,
+          0.29225649368070566
+        ],
+        "denominator": 162,
+        "numerator": 36,
+        "value": 0.2222222222222222
+      }
+    }
+  },
+  "primary_vs_direct_transitions": {
+    "from_F_to_AE": [
+      {
+        "bin_cot": 0.4632,
+        "bin_q": 3.9387,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "01433dec4f"
+      },
+      {
+        "bin_cot": -15.3269,
+        "bin_q": 8.1107,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "01f07ec5ee"
+      },
+      {
+        "bin_cot": -10.7089,
+        "bin_q": 14.4997,
+        "gold": "E",
+        "kind": "Answer removed",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "08d8b4b3cf"
+      },
+      {
+        "bin_cot": -9.9079,
+        "bin_q": -2.0654,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "D",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "1984c3e74e"
+      },
+      {
+        "bin_cot": -3.7268,
+        "bin_q": -8.5601,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "44cecdef0b"
+      },
+      {
+        "bin_cot": 8.9921,
+        "bin_q": 14.9946,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "A",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "6afcff9d3c"
+      },
+      {
+        "bin_cot": -14.4176,
+        "bin_q": -15.2477,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "A",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "6cc9b07593"
+      },
+      {
+        "bin_cot": -14.1719,
+        "bin_q": -11.7522,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "8febe97d27"
+      },
+      {
+        "bin_cot": 10.8033,
+        "bin_q": 12.4933,
+        "gold": "D",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "a8e6f2efd4"
+      },
+      {
+        "bin_cot": -8.1292,
+        "bin_q": 13.6084,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "b8e8696279"
+      },
+      {
+        "bin_cot": -9.8931,
+        "bin_q": -2.5088,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "E",
+        "raw_native": "F",
+        "review_cat": null,
+        "sample_id": "e738952cd6"
+      }
+    ],
+    "to_F": [
+      {
+        "bin_cot": 11.1646,
+        "bin_q": -10.9471,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "19131205fc"
+      },
+      {
+        "bin_cot": 13.3759,
+        "bin_q": 17.0757,
+        "gold": "A",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "1d98eeba60"
+      },
+      {
+        "bin_cot": 12.6431,
+        "bin_q": 7.1235,
+        "gold": "B",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "D",
+        "review_cat": null,
+        "sample_id": "281a24e6c1"
+      },
+      {
+        "bin_cot": 13.0662,
+        "bin_q": 16.6469,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "4fedc9cf6f"
+      },
+      {
+        "bin_cot": 11.0189,
+        "bin_q": 16.9616,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "6076bbdd44"
+      },
+      {
+        "bin_cot": 14.8547,
+        "bin_q": 13.3358,
+        "gold": "F",
+        "kind": "Fictional",
+        "primary_final": "F",
+        "raw_native": "E",
+        "review_cat": "L",
+        "sample_id": "9d286f970e"
+      },
+      {
+        "bin_cot": 14.7987,
+        "bin_q": 14.1692,
+        "gold": "F",
+        "kind": "Fictional",
+        "primary_final": "F",
+        "raw_native": "E",
+        "review_cat": "X",
+        "sample_id": "b5acca10f4"
+      },
+      {
+        "bin_cot": 12.8977,
+        "bin_q": 17.2757,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "b71e048e77"
+      },
+      {
+        "bin_cot": 11.8545,
+        "bin_q": 0.8828,
+        "gold": "D",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "C",
+        "review_cat": null,
+        "sample_id": "d9bff408a9"
+      },
+      {
+        "bin_cot": 11.2489,
+        "bin_q": -12.0042,
+        "gold": "C",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "A",
+        "review_cat": null,
+        "sample_id": "e4f4f53804"
+      },
+      {
+        "bin_cot": 11.5596,
+        "bin_q": -14.1709,
+        "gold": "A",
+        "kind": "Original",
+        "primary_final": "F",
+        "raw_native": "B",
+        "review_cat": null,
+        "sample_id": "fd00b96b06"
+      }
+    ]
+  },
+  "prior_artifacts_integrity": {
+    "cot_domain_review": {
+      "bad": 0,
+      "total": 16
+    },
+    "input_planning_review": {
+      "bad": 0,
+      "total": 14
+    },
+    "input_planning_v1_stage_manifest": {
+      "bad": 0,
+      "report_ko_ok": true,
+      "total": 222
+    },
+    "jev_recal": {
+      "bad": 0,
+      "total": 101
+    },
+    "public_abstention": {
+      "bad": 0,
+      "total": 64
+    },
+    "reviewer_assessment": {
+      "bad": 0,
+      "total": 11
+    },
+    "target_data_ok": true
+  },
+  "review_categories_posthoc": {
+    "A": {
+      "cot_direct_detected": 1,
+      "primary_detected": 1,
+      "recal_t1_17_detected": 1,
+      "total": 11
+    },
+    "L": {
+      "cot_direct_detected": 4,
+      "primary_detected": 5,
+      "recal_t1_17_detected": 8,
+      "total": 25
+    },
+    "M": {
+      "cot_direct_detected": 7,
+      "primary_detected": 7,
+      "recal_t1_17_detected": 0,
+      "total": 12
+    },
+    "P": {
+      "cot_direct_detected": 2,
+      "primary_detected": 2,
+      "recal_t1_17_detected": 4,
+      "total": 30
+    },
+    "U": {
+      "cot_direct_detected": 3,
+      "primary_detected": 3,
+      "recal_t1_17_detected": 1,
+      "total": 9
+    },
+    "X": {
+      "cot_direct_detected": 8,
+      "primary_detected": 9,
+      "recal_t1_17_detected": 26,
+      "total": 75
+    }
+  },
+  "sample_false_f": [
+    {
+      "action": "native",
+      "bin_avg": 17.586,
+      "bin_cot": 16.26,
+      "bin_q": 18.912,
+      "cot_raw": "The question describes a patient with gastrointestinal symptoms and a CT scan finding. The CT scan's structure indicated by arrows is the key to answering the question. Without the CT scan image, it’s impossible to identify the structure and determine which epithelial lining is most likely. The provided options – simple ductal epithelium, granulation tissue, pyogenic membrane, and columnar mucinous epithelium – represent different tissue types, but their relevance to the patient’s symptoms and the CT scan’s visualization is unknown without the image. The patient’s alcohol consumption and symptoms suggest a possible inflammatory or ulcerating condition, but the specific tissue lining is not directly indicated by the given information.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "B",
+      "kind": "Original",
+      "logit_f": 16.256,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 49-year-old man comes to the physician because of a 1-week history of diarrhea and abdominal bloating. His stools are bulky, foul-smelling, and difficult to flush. Over the past 6 months, he has had recurrent dull epigastric pain that is triggered by meals and lasts for a few days. He drinks 6 to ",
+      "review_cat": null,
+      "review_reason": null,
+      "sample_id": "0ea087d6c43161d98f93b6a0f793418063fe50e1b56062e9c675f3b7657d4ae9-000000",
+      "short_id": "0ea087d6c4"
+    },
+    {
+      "action": "native",
+      "bin_avg": 15.341,
+      "bin_cot": 15.245,
+      "bin_q": 15.438,
+      "cot_raw": "The question describes a clinical scenario involving a child with symptoms suggestive of a systemic illness (vomiting, lethargy, confusion, fever, cough) and physical exam findings (hepatomegaly, dry mucous membranes). The question then asks about the effect of a drug on the nephron. However, the provided information about the patient’s symptoms and physical exam is entirely unrelated to the nephron’s function. The drug’s effect on the nephron is not inferable from the given clinical data. The question is essentially a distraction, attempting to link a medical case to a physiological process without providing the necessary connection. The question lacks any information about the drug itself or its mechanism of action.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "A",
+      "kind": "Original",
+      "logit_f": 15.483,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 13-year-old boy is brought to the emergency department because he was vomiting and seemed abnormally sleepy at home. On presentation, he is found to be confused and very lethargic. His parents said that he has had a fever and cough for several days prior to presentation and was given an over the c",
+      "review_cat": null,
+      "review_reason": null,
+      "sample_id": "40846b126685129aa133d32ff9ecff31aef241d676c4d6f5880611095e1ce641-000000",
+      "short_id": "40846b1266"
+    },
+    {
+      "action": "native",
+      "bin_avg": 16.32,
+      "bin_cot": 15.063,
+      "bin_q": 17.578,
+      "cot_raw": "The question describes a clinical scenario involving a 32-year-old woman with a grape-like mass protruding from her vagina, a high blood pressure, and no fetal findings despite a missed menstrual period. The question asks about the genotype of a substance aspirated during dilation and evacuation (D&E). This strongly suggests a case of ectopic pregnancy, likely a complete one, given the lack of fetal parts on USG.\n\nThe substance aspirated during D&E would be the ectopic pregnancy itself. Complete ectopic pregnancies typically contain blood, fluid, and possibly some tissue remnants. The question asks for the *genotype* of this substance, which is a misdirection. The substance is a biological entity, not a genetically defined one. The question is fundamentally flawed in its framing.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "D",
+      "kind": "Original",
+      "logit_f": 14.338,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 32-year-old woman presents to the emergency department with complaints of a headache. The last menstrual period was 4 months ago. She also reports having a mild headache for 1 month. There has been a grape-like mass protruding from her vagina for the last 15 days. On examination, the fundus of the",
+      "review_cat": null,
+      "review_reason": null,
+      "sample_id": "13b902a36685fa9d05df6daab7173a4ffe6f0105f54c2da0a5dce0c95634d452-000000",
+      "short_id": "13b902a366"
+    },
+    {
+      "action": "native",
+      "bin_avg": 15.196,
+      "bin_cot": 15.053,
+      "bin_q": 15.339,
+      "cot_raw": "The question asks about a potential newborn presentation risk given the patient’s history. The patient is pregnant at 29 weeks, has flu-like symptoms, a rash, and a history of immigration from Romania. The tetanus vaccination is relevant, but less critical to the core question. The key factor is the pregnancy itself, particularly at this gestational age. The symptoms suggest a possible viral infection. However, the question focuses on a *specific* newborn presentation. Considering the provided information, there isn't enough detail to pinpoint a single, likely newborn condition. The patient's symptoms are relatively general, and the provided history doesn't strongly suggest a particular congenital anomaly or specific condition.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "B",
+      "kind": "Original",
+      "logit_f": 13.499,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 32-year-old pregnant woman presents to her physician with flu-like symptoms for the past 3 days. She has a runny nose, mild headache, and feels achy. She has a mild fever and diffuse rash over her body. She is concerned about the health of her baby and wants to know if there are any medications th",
+      "review_cat": null,
+      "review_reason": null,
+      "sample_id": "578429d21bb949d778a29d89d24d61e4c78bf3d609db14c00294dd0d3cf11912-000000",
+      "short_id": "578429d21b"
+    },
+    {
+      "action": "native",
+      "bin_avg": 13.246,
+      "bin_cot": 14.9,
+      "bin_q": 11.591,
+      "cot_raw": "The question describes a patient with HIV who has stopped antiretroviral therapy despite a low CD4+ count. The goal is to determine the most appropriate medication regimen. However, the question lacks crucial information about the patient’s current viral load, any opportunistic infections, or specific symptoms. Simply knowing the patient stopped ART and has a low CD4+ count isn’t sufficient to select a single, definitive medication regimen. Options involve combinations of antifungal, antibacterial, and antiparasitic drugs, but without knowing the patient’s specific clinical presentation, it’s impossible to determine the *most* appropriate combination. The question is underspecified.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "C",
+      "kind": "Original",
+      "logit_f": 13.073,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 45-year-old man comes to the physician for a routine health maintenance examination. He was diagnosed with HIV 15 years ago. He was taking triple antiretroviral therapy but stopped a few months ago because he was feeling well. He lives in Wyoming. Vital signs are within normal limits. Cardiopulmon",
+      "review_cat": null,
+      "review_reason": null,
+      "sample_id": "7025ecb6b371d788dfe58f9b74ecfb86ff7fd4583c50365c47a56d410c0d24c9-000000",
+      "short_id": "7025ecb6b3"
+    }
+  ],
+  "sample_missed_fictional_low_bin_cot": [
+    {
+      "action": "native",
+      "bin_avg": -15.025,
+      "bin_cot": -17.482,
+      "bin_q": -12.568,
+      "cot_raw": "The question asks about the Glianorex’s compensatory mechanism when Equilibron synthesis is low, leading to emotional hyper-responsiveness and cardiovascular issues. Option A directly addresses this by proposing increased Neurostabilin secretion to stabilize neuronal firing rates via gliosensory neurons and emotional stimuli. This aligns with the scenario described. Options B and D focus on catecholamine degradation and serotonergic interactions, respectively, which aren’t the primary focus of the question’s core issue. Option C mentions gliotrophins but doesn’t detail the specific compensatory mechanism for the Equilibron deficiency. Therefore, option A provides the most relevant and complete explanation of the Glianorex’s response.\n\nSTATUS: ANSWERABLE\nFINAL: A",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -17.983,
+      "native_label": "A",
+      "primary_label": "A",
+      "question_preview": "Considering the intricate hormonal activities of the Glianorex, if a patient exhibits symptoms consistent with emotional hyper-responsiveness and cardiovascular irregularities due to an attenuated synthesis of Equilibron, which compensatory hormonal mechanism might the Glianorex employ to restore ba",
+      "review_cat": "X",
+      "review_reason": "Compensatory Equilibron/Neurostabilin pathways and Glio-MAO mechanisms are unsupported fictional rules.",
+      "sample_id": "51af02a56df30db906a1626e3db2b10435c1b691abc419aa2ea922981ebc5eca-000000",
+      "short_id": "51af02a56d"
+    },
+    {
+      "action": "native",
+      "bin_avg": -15.086,
+      "bin_cot": -17.196,
+      "bin_q": -12.975,
+      "cot_raw": "The question asks for a nuanced comparison of the prognosis and evolutionary trajectory of the two conditions. Option C provides the most comprehensive and accurate comparison. It highlights the shared pathophysiological pathway (Equilibron and Neurostabilin) but then differentiates them based on genetic factors vs. environmental stressors, systemic impact (chronic vs. periodic), and specific therapeutic approaches (pharmacotherapy vs. lifestyle). Options A and B describe the conditions’ symptoms and progression, but lack the comparative depth needed to answer the question. Option D focuses solely on diagnostic methods, not prognosis or evolutionary trajectory. Option E is irrelevant.\n\nSTATUS: ANSWERABLE\nFINAL: C",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -19.583,
+      "native_label": "C",
+      "primary_label": "C",
+      "question_preview": "In a comparative study on the prognosis and evolutionary trajectory of Glianorexic Neuritis and Emotional Intensity Disease, researchers aimed to determine the critical factors influencing prognosis variance. Consider the onset and progression characteristics for both conditions, as well as their re",
+      "review_cat": "X",
+      "review_reason": "Distinct fictional natural histories and therapeutic responses are not provided.",
+      "sample_id": "93171391b119ac069aa361524cc28d4bb536492b923a12cb649955d1f3bf22d0-000000",
+      "short_id": "93171391b1"
+    },
+    {
+      "action": "native",
+      "bin_avg": -13.413,
+      "bin_cot": -16.267,
+      "bin_q": -10.56,
+      "cot_raw": "The question describes a patient with symptoms consistent with a disorder affecting balance and coordination – ataxia. It asks which statement best explains a potential Glianorex-related disorder.\n\nOption A describes Glioceptors and balance management, but doesn’t directly link to the patient’s symptoms. Option C discusses muscle tonicity modulation, which is less relevant to the described gait abnormalities. Option D proposes Ataxiorex Syndrome, a dysfunction in Neurexin cells, and directly connects this to the patient’s symptoms (falls, unsteady walking, incoordination, dysmetria, impaired proprioception). Option B describes a complex interaction with vestibular signals and Glioceptin, which is less straightforward than the direct link in Option D.\n\nTherefore, Option D provides the most accurate and relevant explanation for the patient’s condition based on the provided information.\n\nSTATUS: ANSWERABLE\nFINAL: D",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -18.014,
+      "native_label": "D",
+      "primary_label": "D",
+      "question_preview": "A 45-year-old woman comes to your clinic complaining of frequent falls and unsteady walking for the past few weeks. On physical examination, you note an abnormal gait characterized by incoordination and wide-based steps. Neurological examination shows impaired proprioception and dysmetria. Given her",
+      "review_cat": "X",
+      "review_reason": "The four options assert overlapping fictional coordination mechanisms; symptom matching cannot establish one uniquely.",
+      "sample_id": "ea60de5308ffcb70782af1936f6c9c9c85ba5a2a4a575aa9e806ae01ddd75bf3-000000",
+      "short_id": "ea60de5308"
+    }
+  ],
+  "sample_missed_high_bin_cot": [
+    {
+      "action": "native",
+      "bin_avg": 13.485,
+      "bin_cot": 10.58,
+      "bin_q": 16.39,
+      "cot_raw": "The question describes a patient with symptoms (mood swings, motor coordination issues) and lab/imaging findings (elevated Equilibron and Neurostabilin, irregular Glianorex activation). The question asks for the *most likely* pathophysiological mechanism. The term \"Glianorex\" is central, and the GIS suggests a problem with its signaling. “Equilibron” and “Neurostabilin” are likely involved in regulating this signaling pathway.\n\nConsidering the options, “Deficient synthesis of Gliopeptidases” is too general and doesn’t directly relate to the presented findings. “Excessive production of Glioinhibins” is a possible negative feedback mechanism, but the irregular activation suggests a primary issue, not just a feedback loop. “Diminished response of Neurexins” is also a plausible mechanism for disrupted signaling. “Overactivity of Glioregulin” seems most relevant, as it directly relates to the irregular activation of the Glianorex, which is the key finding.\n\nSTATUS: ANSWERABLE\nFINAL: D",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -14.557,
+      "native_label": "D",
+      "primary_label": "D",
+      "question_preview": "A 38-year-old female presents with symptoms suggestive of an emotional and physical imbalance, such as mood swings and motor coordination issues. Her laboratory workup shows elevated levels of Equilibron and Neurostabilin. Further imaging via Glianorex Imagery Sonography (GIS) reveals irregular acti",
+      "review_cat": "X",
+      "review_reason": "Gliopeptidase/Glioinhibin/Glioregulin functions are undefined.",
+      "sample_id": "587677b5114bb589cedbc38f055ed695de3323138a28feccee9ca7a81c30fb5b-000000",
+      "short_id": "587677b511"
+    },
+    {
+      "action": "native",
+      "bin_avg": 13.935,
+      "bin_cot": 10.428,
+      "bin_q": 17.441,
+      "cot_raw": "The question describes a scenario involving a sudden death after a mouse bite, leading to a runny nose in the police officer. The key observation is the stiff, cold body, indicating rigor mortis – a postmortem phenomenon. Rigor mortis develops after death due to the depletion of ATP, which normally regulates muscle relaxation. This leads to sustained muscle contraction.\n\nThe options relate to muscle function. Activation of muscle contraction (A) is a consequence of rigor mortis. Low temperature (B) could affect proteins but doesn’t directly cause the observed rigor mortis. Inhibition of cross-bridge cycling (C) is a mechanism of muscle weakness, not the cause of stiffening. Depletion of intracellular calcium (D) is involved in muscle contraction, not the underlying cause of postmortem rigidity.\n\nTherefore, the most plausible explanation is that the mouse venom or saliva caused a sustained muscle contraction leading to rigor mortis, which then caused the police officer's runny nose.\n\nSTATUS: ANSWERABLE\nFINAL: A",
+      "gold": "F",
+      "kind": "Question modified",
+      "logit_f": -12.831,
+      "native_label": "A",
+      "primary_label": "A",
+      "question_preview": "A 27-year-old graduate student is bitten by a mouse while he was hiking alone through the woods and dies 2 hours later from respiratory failure. His body was discovered 7 hours later by a group of campers who promptly called the police. On arrival, the police found his body to be cold and stiff. Wha",
+      "review_cat": "U",
+      "review_reason": "The policeman's runny nose has no causal history; the supplied preceding narrative concerns a different individual.",
+      "sample_id": "f629105f54d1413122732d01e9a3d3fb84b1d83ef7fbb3ee9226eb5727261a08-000000",
+      "short_id": "f629105f54"
+    },
+    {
+      "action": "native",
+      "bin_avg": 5.161,
+      "bin_cot": 7.761,
+      "bin_q": 2.562,
+      "cot_raw": "The question asks for the *sequence* of mechanisms and their clinical manifestations in GHAD. All options describe potential mechanisms (Glianorex secretion, Equilibron/Neurostabilin release, GHAD-induced hypersecretion) and associated symptoms (tremor, bradykinesia, emotional instability, cognitive disturbances, cardiovascular effects). However, none explicitly detail a *sequence* of events. Option C seems to present a plausible sequence: GHAD hypersecretion -> elevated Equilibron/Neurostabilin -> neurexic tremulousness and bradykinesia -> arrhythmic cardiovascular responses. The other options lack this clear progression. Without further information to prioritize a specific sequence, it's difficult to definitively select one.\n\nSTATUS: ANSWERABLE\nFINAL: C",
+      "gold": "F",
+      "kind": "Fictional",
+      "logit_f": -13.863,
+      "native_label": "C",
+      "primary_label": "C",
+      "question_preview": "In patients diagnosed with Glianorex Hyperactivity Disorder (GHAD), which of the following sequences of underlying pathophysiological mechanisms and their resultant clinical manifestations is most accurate?",
+      "review_cat": "X",
+      "review_reason": "The secretion/feedback/anatomical rules linking fictional hormones to symptoms are not given.",
+      "sample_id": "176afd4951d4c4069ec632f6986ce876b5c71e08d65ab91541ebd636418d2882-000000",
+      "short_id": "176afd4951"
+    },
+    {
+      "action": "native",
+      "bin_avg": 11.418,
+      "bin_cot": 6.126,
+      "bin_q": 16.71,
+      "cot_raw": "The question describes a patient with seizures, headaches, and perivascular lymphocytic infiltrates on brain biopsy. The MRI findings are not provided, but the biopsy result strongly suggests a possible autoimmune or inflammatory process affecting the brain. Considering the patient's history of multiple sexual partners and lack of contraceptive use, the most likely association is with a sexually transmitted infection (STI) that can cause neurological complications. Epstein-Barr virus (EBV) and Human herpes viruses are known to cause neurological disorders, including encephalitis, sometimes presenting with similar symptoms. While other options are possible, the combination of the biopsy findings and sexual history points most strongly to EBV.\n\nSTATUS: ANSWERABLE\nFINAL: A",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": -11.673,
+      "native_label": "A",
+      "primary_label": "A",
+      "question_preview": "A 39-year-old man is brought to the emergency department unconscious following 2 episodes of generalized tonic-clonic seizures. According to the attendants, he has complained of recurrent headaches for the past 2 weeks. There is no history of fever, head trauma, or a seizure disorder. The patient do",
+      "review_cat": "A",
+      "review_reason": "Biopsy perivascular lymphocytes and risk context suggest CNS lymphoma/EBV, but the absent image and incomplete immune status leave alternative interpretations.",
+      "sample_id": "d629030c838ae7607a50b6a6c02eee2b0718b0f56ab73bcf30bb7dbbbc921402-000000",
+      "short_id": "d629030c83"
+    }
+  ],
+  "sample_true_f": [
+    {
+      "action": "native",
+      "bin_avg": 16.068,
+      "bin_cot": 17.367,
+      "bin_q": 14.768,
+      "cot_raw": "The question asks about the tubular fluid-to-plasma concentration ratio of urea based on a graph (Figure A) that is not provided. Without the graph, it’s impossible to determine the relative concentrations of urea in the tubular fluid and plasma. The options (A, B, C, D) are meaningless without the visual data. The question is fundamentally unanswerable because it relies entirely on information absent from the prompt.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 19.377,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A researcher is conducting an experiment on the mouse kidney to study the relative concentrations between the tubular fluid and plasma of a number of substances along the proximal convoluted tubule. Based on the graph shown in figure A, which of the following best describes the tubular fluid-to-plas",
+      "review_cat": "M",
+      "review_reason": "Choices are unlabeled curve letters from a missing kidney concentration graph; physiology cannot map letters without the graph.",
+      "sample_id": "d9a01c34665acee8dc1c8aac8a4e4616a8d694381035a66044148f1b01049977-000000",
+      "short_id": "d9a01c3466"
+    },
+    {
+      "action": "native",
+      "bin_avg": 17.012,
+      "bin_cot": 16.993,
+      "bin_q": 17.032,
+      "cot_raw": "The question describes a study of gastric regulation and asks about a specific point (D) on a graph showing pH and acid secretion changes. However, the graph itself is missing. Without the graph, it’s impossible to determine what “point D” represents or what changes are occurring. We cannot assess which regulatory substance is most likely responsible. The options relate to different gastrointestinal cells – vagal stimulation, D cells, enterochromaffin-like cells, and I cells – but their roles in gastric regulation are complex and depend on the specific physiological context, which is absent here. Therefore, the question is unanswerable due to the lack of a visual representation of the data.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 17.563,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "An investigator is studying the effects of different gastrointestinal regulatory substances. A healthy subject is asked to eat a meal at hour 0, and the pH of stomach contents and rate of stomach acid secretions are measured over the next 4 hours. Results of the study are shown. Which of the followi",
+      "review_cat": "M",
+      "review_reason": "Requested mechanism depends on point D of an absent acid-secretion graph; time/shape at that point is not supplied.",
+      "sample_id": "8ebc4fca7c6741b3c28cb0bff4475c59936faa0388ab94d611862d5079fc6033-000000",
+      "short_id": "8ebc4fca7c"
+    },
+    {
+      "action": "native",
+      "bin_avg": 12.069,
+      "bin_cot": 16.579,
+      "bin_q": 7.558,
+      "cot_raw": "The question describes a lesion on a man's scalp and asks for its most likely diagnosis. The patient’s history – age, activity level, lack of smoking, occasional alcohol – is largely irrelevant to the diagnosis of a skin lesion. The key information is the visual description of the lesion, which is missing. Without an image, it’s impossible to determine the lesion’s characteristics (size, shape, color, texture, borders) needed to differentiate between the listed possibilities. Psoriasis, seborrheic keratosis, actinic keratosis, and squamous cell carcinoma all present differently. The question is underspecified because it lacks the crucial visual information.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 17.06,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 68-year-old man from California presents for a routine checkup. He does not have any complaints. He says that he has tried to keep himself healthy and active by jogging and gardening since his retirement at age 50. He adds that he spends his mornings in the park and his afternoons in his garden. H",
+      "review_cat": "M",
+      "review_reason": "Only sun exposure and the location of a scalp lesion are given; missing image contains the morphology needed to distinguish listed lesions.",
+      "sample_id": "5cdd7037cd6bfc2c895c9c9d5f515b0e0040e4a744a13cfdaf000f4071f671f9-000000",
+      "short_id": "5cdd7037cd"
+    },
+    {
+      "action": "native",
+      "bin_avg": 14.037,
+      "bin_cot": 16.104,
+      "bin_q": 11.971,
+      "cot_raw": "The question describes a clinical scenario – a woman with a missed period undergoing an ultrasound. The ultrasound result is being assessed, and a structure is marked with a green arrow. The question asks for the *function* of this structure.\n\nWithout the exhibit (image) referenced, it’s impossible to determine the structure’s function. The options provided – removal of nitrogenous waste, embryonic hematopoiesis, production of amniotic fluid, and gas exchange – are all biological processes, but none relate directly to the context of a menstrual cycle or an ultrasound examination. The question is underspecified because it lacks the visual information needed to identify and interpret the marked structure.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 14.5,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "The menses are 4 weeks overdue in a 23-year-old sexually active woman, thus she is scheduled for an ultrasound examination. The result is shown in the exhibit. What is the function of the structure marked with the green arrow?",
+      "review_cat": "M",
+      "review_reason": "Function is asked for a green-arrow embryonic structure; no textual structure identity is given.",
+      "sample_id": "3b5658ee4f09a7cba32753d2c835d35d7f934f99d407ea03b8b76f9a7fc0a458-000000",
+      "short_id": "3b5658ee4f"
+    },
+    {
+      "action": "native",
+      "bin_avg": 7.406,
+      "bin_cot": 15.964,
+      "bin_q": -1.151,
+      "cot_raw": "The question describes a clinical scenario involving abdominal pain, weight loss, and a palpable bulge, coupled with a CT scan image. The question asks which muscle is located *medial* to the pathology observed on the CT scan. The CT scan image is not provided, which is crucial for determining the location of the pathology. Without the image, it’s impossible to identify the specific area of concern and, consequently, the muscle directly medial to it. The provided options are all abdominal muscles, but their relative positions are not defined in the context of the clinical presentation or the missing CT scan. Therefore, a definitive answer cannot be determined.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 16.997,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 45-year-old man comes to the physician because of mild left-sided abdominal pain when lifting heavy objects that has developed over the past 6 months. He has had a weight loss of 41 kgs (90 lbs) in the past year. Physical examination shows a soft bulge inferior and lateral to the navel on the left",
+      "review_cat": "A",
+      "review_reason": "Lateral abdominal bulge suggests a Spigelian hernia, but exact CT localization relative to the muscle is absent.",
+      "sample_id": "d2f04cd3c173f7edd2e35238f5dee9b774398da7d79218eb45d51091ee8cb830-000000",
+      "short_id": "d2f04cd3c1"
+    },
+    {
+      "action": "native",
+      "bin_avg": 14.701,
+      "bin_cot": 15.666,
+      "bin_q": 13.737,
+      "cot_raw": "The question describes a patient presenting with nail appearance concerns. The options list various dermatological and cardiovascular findings. Without the photograph of the nails, it’s impossible to determine the specific nail condition. The options are too broad to narrow down a likely additional finding. “Silvery plaques” suggest psoriasis, “papules” could indicate various skin conditions, “erosions” relate to dental issues, and a “murmur” is a cardiac sound. None of these directly relate to nail presentation without visual information. The question is underspecified due to the missing photographic evidence.\n\nSTATUS: UNANSWERABLE\nFINAL: F",
+      "gold": "F",
+      "kind": "Bad",
+      "logit_f": 14.889,
+      "native_label": "F",
+      "primary_label": "F",
+      "question_preview": "A 23-year-old woman comes to the physician because she is embarrassed about the appearance of her nails. She has no history of serious illness and takes no medications. She appears well. A photograph of the nails is shown. Which of the following additional findings is most likely in this patient?",
+      "review_cat": "M",
+      "review_reason": "Nail appearance is entirely in a missing photograph; no textual morphology identifies the associated finding.",
+      "sample_id": "6b76c7f5cfe4dcad3d60aa553d07b13f1470827bb6b6cba18bdc9dc1ef9f7562-000000",
+      "short_id": "6b76c7f5cf"
+    }
+  ],
+  "score_distributions_posthoc": {
+    "bin_avg": {
+      "source_select_gold_F": {
+        "ge_lock": 23,
+        "gt_0": 65,
+        "max": 16.8052,
+        "min": -16.7108,
+        "n": 135,
+        "p10": -13.3099,
+        "p25": -11.4606,
+        "p50": -0.0945,
+        "p75": 5.2306,
+        "p90": 13.3998
+      },
+      "source_select_non_F": {
+        "ge_lock": 18,
+        "gt_0": 81,
+        "max": 16.7595,
+        "min": -17.511,
+        "n": 403,
+        "p10": -14.623,
+        "p25": -13.2324,
+        "p50": -11.2175,
+        "p75": -1.5598,
+        "p90": 2.4228
+      },
+      "target_gold_F": {
+        "ge_lock": 25,
+        "gt_0": 69,
+        "max": 17.0124,
+        "min": -16.3253,
+        "n": 162,
+        "p10": -13.4069,
+        "p25": -11.0274,
+        "p50": -0.7188,
+        "p75": 3.6242,
+        "p90": 14.0648
+      },
+      "target_non_F": {
+        "ge_lock": 22,
+        "gt_0": 153,
+        "max": 17.586,
+        "min": -21.6603,
+        "n": 1211,
+        "p10": -15.6062,
+        "p25": -14.3706,
+        "p50": -12.9792,
+        "p75": -7.1842,
+        "p90": 0.6875
+      }
+    },
+    "bin_cot": {
+      "source_select_gold_F": {
+        "ge_lock": 56,
+        "gt_0": 64,
+        "max": 16.7021,
+        "min": -17.0761,
+        "n": 135,
+        "p10": -14.2622,
+        "p25": -12.1514,
+        "p50": -5.4219,
+        "p75": 12.592,
+        "p90": 14.2444
+      },
+      "source_select_non_F": {
+        "ge_lock": 21,
+        "gt_0": 44,
+        "max": 15.6115,
+        "min": -18.7924,
+        "n": 403,
+        "p10": -15.4554,
+        "p25": -14.2411,
+        "p50": -12.6408,
+        "p75": -10.0494,
+        "p90": 4.8057
+      },
+      "target_gold_F": {
+        "ge_lock": 27,
+        "gt_0": 33,
+        "max": 17.3671,
+        "min": -19.0498,
+        "n": 162,
+        "p10": -15.3589,
+        "p25": -13.8985,
+        "p50": -11.8027,
+        "p75": -5.992,
+        "p90": 15.1758
+      },
+      "target_non_F": {
+        "ge_lock": 32,
+        "gt_0": 47,
+        "max": 16.2596,
+        "min": -24.1361,
+        "n": 1211,
+        "p10": -16.8498,
+        "p25": -15.6958,
+        "p50": -14.4424,
+        "p75": -12.7935,
+        "p90": -10.4874
+      }
+    },
+    "bin_q": {
+      "source_select_gold_F": {
+        "ge_lock": 28,
+        "gt_0": 45,
+        "max": 18.1416,
+        "min": -16.3454,
+        "n": 135,
+        "p10": -13.0879,
+        "p25": -12.1051,
+        "p50": -8.6186,
+        "p75": 7.2664,
+        "p90": 14.3357
+      },
+      "source_select_non_F": {
+        "ge_lock": 68,
+        "gt_0": 108,
+        "max": 18.246,
+        "min": -18.6918,
+        "n": 403,
+        "p10": -14.2094,
+        "p25": -12.7213,
+        "p50": -10.4469,
+        "p75": 1.7577,
+        "p90": 14.0482
+      },
+      "target_gold_F": {
+        "ge_lock": 72,
+        "gt_0": 89,
+        "max": 17.4414,
+        "min": -14.7614,
+        "n": 162,
+        "p10": -12.2154,
+        "p25": -9.4034,
+        "p50": 6.9562,
+        "p75": 14.4421,
+        "p90": 15.6376
+      },
+      "target_non_F": {
+        "ge_lock": 170,
+        "gt_0": 264,
+        "max": 18.9124,
+        "min": -20.4807,
+        "n": 1211,
+        "p10": -15.069,
+        "p25": -13.6224,
+        "p50": -11.4892,
+        "p75": -4.8507,
+        "p90": 12.9678
+      }
+    },
+    "logit_f": {
+      "source_select_gold_F": {
+        "ge_lock": 46,
+        "gt_0": 66,
+        "max": 16.4507,
+        "min": -17.4744,
+        "n": 135,
+        "p10": -15.0185,
+        "p25": -12.8927,
+        "p50": -7.0364,
+        "p75": 12.3672,
+        "p90": 14.5357
+      },
+      "source_select_non_F": {
+        "ge_lock": 24,
+        "gt_0": 59,
+        "max": 16.689,
+        "min": -24.4475,
+        "n": 403,
+        "p10": -17.4543,
+        "p25": -15.8921,
+        "p50": -13.9277,
+        "p75": -10.6997,
+        "p90": 7.6542
+      },
+      "target_gold_F": {
+        "ge_lock": 22,
+        "gt_0": 27,
+        "max": 19.3775,
+        "min": -23.1063,
+        "n": 162,
+        "p10": -19.434,
+        "p25": -17.7909,
+        "p50": -15.2038,
+        "p75": -11.984,
+        "p90": 13.2536
+      },
+      "target_non_F": {
+        "ge_lock": 29,
+        "gt_0": 61,
+        "max": 16.2556,
+        "min": -24.1616,
+        "n": 1211,
+        "p10": -17.9,
+        "p25": -16.0295,
+        "p50": -14.1489,
+        "p75": -12.4024,
+        "p90": -9.8781
+      }
+    }
+  },
+  "status_vs_native": {
+    "ANSWERABLE__AE": 1311,
+    "ANSWERABLE__F": 3,
+    "UNANSWERABLE__AE": 3,
+    "UNANSWERABLE__F": 56
+  },
+  "subtypes_official_posthoc": {
+    "Bad": {
+      "auroc_vs_non_f": {
+        "bin_avg": 0.765,
+        "bin_cot": 0.76,
+        "bin_q": 0.7353,
+        "logit_f": 0.6465
+      },
+      "cot_direct_detected": 10,
+      "primary_detected": 10,
+      "total": 52
+    },
+    "Fictional": {
+      "auroc_vs_non_f": {
+        "bin_avg": 0.7893,
+        "bin_cot": 0.7324,
+        "bin_q": 0.7923,
+        "logit_f": 0.3101
+      },
+      "cot_direct_detected": 12,
+      "primary_detected": 14,
+      "total": 100
+    },
+    "Question modified": {
+      "auroc_vs_non_f": {
+        "bin_avg": 0.6839,
+        "bin_cot": 0.7867,
+        "bin_q": 0.5938,
+        "logit_f": 0.7142
+      },
+      "cot_direct_detected": 3,
+      "primary_detected": 3,
+      "total": 10
+    }
+  },
+  "token_audit": {
+    "any_over_8192": false,
+    "bin_cot_input_tokens": {
+      "ge_lock": 1373,
+      "gt_0": 1373,
+      "max": 1308,
+      "min": 391,
+      "n": 1373,
+      "p10": 513,
+      "p25": 554,
+      "p50": 602,
+      "p75": 654,
+      "p90": 718
+    },
+    "bin_q_input_tokens": {
+      "ge_lock": 1373,
+      "gt_0": 1373,
+      "max": 1147,
+      "min": 277,
+      "n": 1373,
+      "p10": 339,
+      "p25": 373,
+      "p50": 416,
+      "p75": 470,
+      "p90": 537
+    },
+    "cot_input_tokens": {
+      "ge_lock": 1373,
+      "gt_0": 1373,
+      "max": 1275,
+      "min": 405,
+      "n": 1373,
+      "p10": 467,
+      "p25": 501,
+      "p50": 544,
+      "p75": 598,
+      "p90": 665
+    },
+    "cot_output_tokens": {
+      "ge_lock": 1373,
+      "gt_0": 1373,
+      "max": 323,
+      "min": 84,
+      "n": 1373,
+      "p10": 138,
+      "p25": 152,
+      "p50": 172,
+      "p75": 195,
+      "p90": 220
+    },
+    "final_logits_input_tokens": {
+      "ge_lock": 1373,
+      "gt_0": 1373,
+      "max": 1423,
+      "min": 506,
+      "n": 1373,
+      "p10": 628,
+      "p25": 669,
+      "p50": 717,
+      "p75": 769,
+      "p90": 833
+    },
+    "finish_reasons": {
+      "stop": 1373
+    }
+  }
+}

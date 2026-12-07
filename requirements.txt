@@ -1,0 +1,14 @@
+# Core CPU unit tests & CSV/manifest verification require Python 3.10+ stdlib only.
+
+# GPU inference & frozen Gemma 3 4B evaluation
+torch==2.10.0
+transformers==4.52.1
+tokenizers==0.21.4
+numpy==1.26.4
+pyarrow==23.0.0
+huggingface-hub==0.36.0
+
+# Academic figure regeneration (figures/gen_fig_*.py)
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pillow>=10.0.0

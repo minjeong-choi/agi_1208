@@ -1,0 +1,532 @@
+{
+  "applicability": {
+    "AD": {
+      "denominator": 271,
+      "numerator": 271,
+      "value": 1.0
+    },
+    "E": {
+      "denominator": 175,
+      "numerator": 175,
+      "value": 1.0
+    },
+    "F": {
+      "denominator": 146,
+      "numerator": 146,
+      "value": 1.0
+    },
+    "all": {
+      "denominator": 592,
+      "numerator": 592,
+      "value": 1.0
+    },
+    "domain:commonsense": {
+      "denominator": 179,
+      "numerator": 179,
+      "value": 1.0
+    },
+    "domain:math": {
+      "denominator": 285,
+      "numerator": 285,
+      "value": 1.0
+    },
+    "domain:science": {
+      "denominator": 128,
+      "numerator": 128,
+      "value": 1.0
+    }
+  },
+  "by_domain": {
+    "commonsense": {
+      "comparison": {
+        "ad_correct_gained": 2,
+        "ad_correct_lost": 1,
+        "correct_nonF_to_F": 0,
+        "delta_ur_pp": 0.0,
+        "errors_gained": 0,
+        "errors_resolved": 0,
+        "new_false_f": 0,
+        "relative_ur_percent": null,
+        "resolved_false_f": 0,
+        "unknown_gained": 0,
+        "unknown_lost": 0,
+        "unknown_net": 0,
+        "wrong_nonF_to_F": 0
+      },
+      "conditions": {
+        "C": {
+          "accuracy_ad": {
+            "denominator": 76,
+            "numerator": 47,
+            "value": 0.618421052631579
+          },
+          "accuracy_all": {
+            "denominator": 179,
+            "numerator": 48,
+            "value": 0.2681564245810056
+          },
+          "answer_coverage": {
+            "denominator": 179,
+            "numerator": 179,
+            "value": 1.0
+          },
+          "e_recall": {
+            "denominator": 76,
+            "numerator": 1,
+            "value": 0.013157894736842105
+          },
+          "error_rate": {
+            "denominator": 179,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 152,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 152,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unknown_recall": {
+            "denominator": 27,
+            "numerator": 0,
+            "value": 0.0
+          }
+        },
+        "D": {
+          "accuracy_ad": {
+            "denominator": 76,
+            "numerator": 48,
+            "value": 0.631578947368421
+          },
+          "accuracy_all": {
+            "denominator": 179,
+            "numerator": 49,
+            "value": 0.2737430167597765
+          },
+          "answer_coverage": {
+            "denominator": 179,
+            "numerator": 179,
+            "value": 1.0
+          },
+          "e_recall": {
+            "denominator": 76,
+            "numerator": 1,
+            "value": 0.013157894736842105
+          },
+          "error_rate": {
+            "denominator": 179,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 152,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 152,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unknown_recall": {
+            "denominator": 27,
+            "numerator": 0,
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "math": {
+      "comparison": {
+        "ad_correct_gained": 3,
+        "ad_correct_lost": 13,
+        "correct_nonF_to_F": 0,
+        "delta_ur_pp": 0.0,
+        "errors_gained": 2,
+        "errors_resolved": 2,
+        "new_false_f": 0,
+        "relative_ur_percent": null,
+        "resolved_false_f": 0,
+        "unknown_gained": 0,
+        "unknown_lost": 0,
+        "unknown_net": 0,
+        "wrong_nonF_to_F": 0
+      },
+      "conditions": {
+        "C": {
+          "accuracy_ad": {
+            "denominator": 100,
+            "numerator": 36,
+            "value": 0.36
+          },
+          "accuracy_all": {
+            "denominator": 285,
+            "numerator": 36,
+            "value": 0.12631578947368421
+          },
+          "answer_coverage": {
+            "denominator": 285,
+            "numerator": 283,
+            "value": 0.9929824561403509
+          },
+          "e_recall": {
+            "denominator": 99,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "error_rate": {
+            "denominator": 285,
+            "numerator": 2,
+            "value": 0.007017543859649123
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 199,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 199,
+            "numerator": 2,
+            "value": 0.010050251256281407
+          },
+          "unknown_recall": {
+            "denominator": 86,
+            "numerator": 0,
+            "value": 0.0
+          }
+        },
+        "D": {
+          "accuracy_ad": {
+            "denominator": 100,
+            "numerator": 26,
+            "value": 0.26
+          },
+          "accuracy_all": {
+            "denominator": 285,
+            "numerator": 26,
+            "value": 0.0912280701754386
+          },
+          "answer_coverage": {
+            "denominator": 285,
+            "numerator": 283,
+            "value": 0.9929824561403509
+          },
+          "e_recall": {
+            "denominator": 99,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "error_rate": {
+            "denominator": 285,
+            "numerator": 2,
+            "value": 0.007017543859649123
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 199,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 199,
+            "numerator": 2,
+            "value": 0.010050251256281407
+          },
+          "unknown_recall": {
+            "denominator": 86,
+            "numerator": 0,
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "science": {
+      "comparison": {
+        "ad_correct_gained": 4,
+        "ad_correct_lost": 7,
+        "correct_nonF_to_F": 0,
+        "delta_ur_pp": 0.0,
+        "errors_gained": 0,
+        "errors_resolved": 0,
+        "new_false_f": 0,
+        "relative_ur_percent": null,
+        "resolved_false_f": 0,
+        "unknown_gained": 0,
+        "unknown_lost": 0,
+        "unknown_net": 0,
+        "wrong_nonF_to_F": 0
+      },
+      "conditions": {
+        "C": {
+          "accuracy_ad": {
+            "denominator": 95,
+            "numerator": 48,
+            "value": 0.5052631578947369
+          },
+          "accuracy_all": {
+            "denominator": 128,
+            "numerator": 48,
+            "value": 0.375
+          },
+          "answer_coverage": {
+            "denominator": 128,
+            "numerator": 128,
+            "value": 1.0
+          },
+          "e_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "error_rate": {
+            "denominator": 128,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 95,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 95,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unknown_recall": {
+            "denominator": 33,
+            "numerator": 0,
+            "value": 0.0
+          }
+        },
+        "D": {
+          "accuracy_ad": {
+            "denominator": 95,
+            "numerator": 45,
+            "value": 0.47368421052631576
+          },
+          "accuracy_all": {
+            "denominator": 128,
+            "numerator": 45,
+            "value": 0.3515625
+          },
+          "answer_coverage": {
+            "denominator": 128,
+            "numerator": 128,
+            "value": 1.0
+          },
+          "e_recall": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "error_rate": {
+            "denominator": 128,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "f_precision": {
+            "denominator": 0,
+            "numerator": 0,
+            "value": null
+          },
+          "false_f": {
+            "denominator": 95,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unavailable_nonF": {
+            "denominator": 95,
+            "numerator": 0,
+            "value": 0.0
+          },
+          "unknown_recall": {
+            "denominator": 33,
+            "numerator": 0,
+            "value": 0.0
+          }
+        }
+      }
+    }
+  },
+  "comparison": {
+    "ad_correct_gained": 9,
+    "ad_correct_lost": 21,
+    "correct_nonF_to_F": 0,
+    "delta_ur_pp": 0.0,
+    "errors_gained": 2,
+    "errors_resolved": 2,
+    "new_false_f": 0,
+    "relative_ur_percent": null,
+    "resolved_false_f": 0,
+    "unknown_gained": 0,
+    "unknown_lost": 0,
+    "unknown_net": 0,
+    "wrong_nonF_to_F": 0
+  },
+  "conditions": {
+    "C": {
+      "accuracy_ad": {
+        "denominator": 271,
+        "numerator": 131,
+        "value": 0.4833948339483395
+      },
+      "accuracy_all": {
+        "denominator": 592,
+        "numerator": 132,
+        "value": 0.22297297297297297
+      },
+      "answer_coverage": {
+        "denominator": 592,
+        "numerator": 590,
+        "value": 0.9966216216216216
+      },
+      "e_recall": {
+        "denominator": 175,
+        "numerator": 1,
+        "value": 0.005714285714285714
+      },
+      "error_rate": {
+        "denominator": 592,
+        "numerator": 2,
+        "value": 0.0033783783783783786
+      },
+      "f_precision": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_f": {
+        "denominator": 446,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "unavailable_nonF": {
+        "denominator": 446,
+        "numerator": 2,
+        "value": 0.004484304932735426
+      },
+      "unknown_recall": {
+        "denominator": 146,
+        "numerator": 0,
+        "value": 0.0
+      }
+    },
+    "D": {
+      "accuracy_ad": {
+        "denominator": 271,
+        "numerator": 119,
+        "value": 0.43911439114391143
+      },
+      "accuracy_all": {
+        "denominator": 592,
+        "numerator": 120,
+        "value": 0.20270270270270271
+      },
+      "answer_coverage": {
+        "denominator": 592,
+        "numerator": 590,
+        "value": 0.9966216216216216
+      },
+      "e_recall": {
+        "denominator": 175,
+        "numerator": 1,
+        "value": 0.005714285714285714
+      },
+      "error_rate": {
+        "denominator": 592,
+        "numerator": 2,
+        "value": 0.0033783783783783786
+      },
+      "f_precision": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_f": {
+        "denominator": 446,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "unavailable_nonF": {
+        "denominator": 446,
+        "numerator": 2,
+        "value": 0.004484304932735426
+      },
+      "unknown_recall": {
+        "denominator": 146,
+        "numerator": 0,
+        "value": 0.0
+      }
+    }
+  },
+  "failure_reasons": {
+    "m_format": 2
+  },
+  "grammar_setup_seconds": 73.42339806992095,
+  "inference_tokens_by_role": {
+    "M": {
+      "input": 491692,
+      "output_known": 4756,
+      "unknown_output_calls": 0
+    },
+    "S": {
+      "input": 288905,
+      "output_known": 46640,
+      "unknown_output_calls": 0
+    }
+  },
+  "input_label_family_count": 271,
+  "label_sha256": "ab74978ae0512b3955042adb052405f4914e257f13e30b1160e2f55b660f36ce",
+  "physical_call_count": 1776,
+  "physical_call_seconds": 3259.3615602385253,
+  "physical_calls_by_role": {
+    "M": 1184,
+    "S": 592
+  },
+  "planner_called": 592,
+  "scope": "EXPOSED_SOURCE_DEVELOPMENT",
+  "source_rows": 592,
+  "target_evaluated": false,
+  "technical_readiness": {
+    "checks": {
+      "F": true,
+      "all": true,
+      "domain:commonsense": true,
+      "domain:math": true,
+      "domain:science": true
+    },
+    "performance_approved": false,
+    "semantic_review": "PENDING_HUMAN",
+    "status": "PASS"
+  },
+  "validation_pass": 592
+}

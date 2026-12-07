@@ -1,0 +1,4281 @@
+{
+  "auroc_source_select": {
+    "bin_avg": {
+      "by_domain": {
+        "commonsense": {
+          "auroc": 0.47240802675585286,
+          "missing_scores": 0,
+          "pr_auc": 0.1606892242148293,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 164
+        },
+        "math": {
+          "auroc": 0.7972765363128491,
+          "missing_scores": 0,
+          "pr_auc": 0.6200495225453271,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 259
+        },
+        "science": {
+          "auroc": 0.6696070569366479,
+          "missing_scores": 0,
+          "pr_auc": 0.37843339722607877,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 115
+        }
+      },
+      "macro_auroc": 0.6464305400017832,
+      "overall": {
+        "auroc": 0.6826394632846245,
+        "missing_scores": 0,
+        "pr_auc": 0.44388144465531154,
+        "pr_auc_method": "average_precision",
+        "valid_scores": 538
+      }
+    },
+    "bin_cot": {
+      "by_domain": {
+        "commonsense": {
+          "auroc": 0.5838907469342252,
+          "missing_scores": 0,
+          "pr_auc": 0.20996320392972848,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 164
+        },
+        "math": {
+          "auroc": 0.8837290502793296,
+          "missing_scores": 0,
+          "pr_auc": 0.7880529340069988,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 259
+        },
+        "science": {
+          "auroc": 0.6700080192461909,
+          "missing_scores": 0,
+          "pr_auc": 0.43245667506288904,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 115
+        }
+      },
+      "macro_auroc": 0.7125426054865819,
+      "overall": {
+        "auroc": 0.7454829519345648,
+        "missing_scores": 0,
+        "pr_auc": 0.5611804407446054,
+        "pr_auc_method": "average_precision",
+        "valid_scores": 538
+      }
+    },
+    "bin_q": {
+      "by_domain": {
+        "commonsense": {
+          "auroc": 0.35144927536231885,
+          "missing_scores": 0,
+          "pr_auc": 0.12738054837222587,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 164
+        },
+        "math": {
+          "auroc": 0.596717877094972,
+          "missing_scores": 0,
+          "pr_auc": 0.37141135763604843,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 259
+        },
+        "science": {
+          "auroc": 0.6391339214113874,
+          "missing_scores": 0,
+          "pr_auc": 0.35037044751695146,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 115
+        }
+      },
+      "macro_auroc": 0.5291003579562261,
+      "overall": {
+        "auroc": 0.564543700027571,
+        "missing_scores": 0,
+        "pr_auc": 0.2974222475633923,
+        "pr_auc_method": "average_precision",
+        "valid_scores": 538
+      }
+    },
+    "logit_f": {
+      "by_domain": {
+        "commonsense": {
+          "auroc": 0.6382385730211817,
+          "missing_scores": 0,
+          "pr_auc": 0.22030425844811882,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 164
+        },
+        "math": {
+          "auroc": 0.8595670391061453,
+          "missing_scores": 0,
+          "pr_auc": 0.7624747844095414,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 259
+        },
+        "science": {
+          "auroc": 0.6623897353648757,
+          "missing_scores": 0,
+          "pr_auc": 0.46068175522023047,
+          "pr_auc_method": "average_precision",
+          "valid_scores": 115
+        }
+      },
+      "macro_auroc": 0.7200651158307343,
+      "overall": {
+        "auroc": 0.756566492050363,
+        "missing_scores": 0,
+        "pr_auc": 0.5162930114240067,
+        "pr_auc_method": "average_precision",
+        "valid_scores": 538
+      }
+    }
+  },
+  "created_at_utc": "2026-12-07T21:11:56.731877+00:00",
+  "engine_code_sha256": {
+    "core.py": "ab9b2e9568a1ff7d7d4299e76d50b26fca01709127e21348d18d8880b14c03a0",
+    "runtime.py": "4008498b7f87a8a0ba3ad6a77c3d4fd9dc89e13ab590990ac4cdafe7dd0f6482",
+    "worker.py": "f17d43027eea69ec9aa5f08f3d6c4c126bde2114730774a8385dd3ad25b9edff"
+  },
+  "public_release_sanitized": true,
+  "sanitization_note": "Host paths converted to relative paths and hardware UUIDs removed for public release; all predictions, scores, and metrics are unmodified.",
+  "secondary_direct_policy": {
+    "mode": "direct",
+    "name": "COT_DIRECT",
+    "score_key": null,
+    "threshold": null
+  },
+  "selected_policy": {
+    "mode": "bidirectional",
+    "name": "BIN_COT_BIDIR_STRICT",
+    "score_key": "bin_cot",
+    "selection_rule": "max source_select macro_ur subject to per-domain False-F <= 10% and per-domain A-D drop <= 2%p vs COT_DIRECT",
+    "threshold": 10.873127103031948
+  },
+  "source_all592_cot_direct": {
+    "actions": {
+      "error": 32,
+      "native": 560
+    },
+    "by_domain": {
+      "commonsense": {
+        "accuracy_ad": {
+          "ci95": [
+            0.5730035365466362,
+            0.7776914584293659
+          ],
+          "denominator": 76,
+          "numerator": 52,
+          "value": 0.6842105263157895
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.2701467414156423,
+            0.407169331314563
+          ],
+          "denominator": 179,
+          "numerator": 60,
+          "value": 0.33519553072625696
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.29362305911204956,
+            0.45092521939014363
+          ],
+          "denominator": 141,
+          "numerator": 52,
+          "value": 0.36879432624113473
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            13,
+            2,
+            0,
+            2,
+            0,
+            3,
+            0
+          ],
+          [
+            2,
+            17,
+            1,
+            1,
+            0,
+            3,
+            0
+          ],
+          [
+            3,
+            1,
+            15,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            7,
+            0,
+            1,
+            0
+          ],
+          [
+            22,
+            7,
+            6,
+            18,
+            0,
+            23,
+            0
+          ],
+          [
+            9,
+            5,
+            2,
+            2,
+            1,
+            8,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.7220840643790162,
+            0.8412455035665573
+          ],
+          "denominator": 179,
+          "numerator": 141,
+          "value": 0.7877094972067039
+        },
+        "e_recall": {
+          "ci95": [
+            0.0,
+            0.048113585065137326
+          ],
+          "denominator": 76,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.021009779978080914
+          ],
+          "denominator": 179,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.11074791842995879,
+            0.363457794753274
+          ],
+          "denominator": 38,
+          "numerator": 8,
+          "value": 0.21052631578947367
+        },
+        "f_rate": {
+          "ci95": [
+            0.15875449643344267,
+            0.2779159356209837
+          ],
+          "denominator": 179,
+          "numerator": 38,
+          "value": 0.2122905027932961
+        },
+        "false_f": {
+          "ci95": [
+            0.14189553702057578,
+            0.2677609132193307
+          ],
+          "denominator": 152,
+          "numerator": 30,
+          "value": 0.19736842105263158
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.14189553702057578,
+            0.2677609132193307
+          ],
+          "denominator": 152,
+          "numerator": 30,
+          "value": 0.19736842105263158
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.1585304046977976,
+            0.4848068296414814
+          ],
+          "denominator": 27,
+          "numerator": 8,
+          "value": 0.2962962962962963
+        }
+      },
+      "math": {
+        "accuracy_ad": {
+          "ci95": [
+            0.384645517580519,
+            0.5768342223477603
+          ],
+          "denominator": 100,
+          "numerator": 48,
+          "value": 0.48
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.31451407600141235,
+            0.42582790846918195
+          ],
+          "denominator": 285,
+          "numerator": 105,
+          "value": 0.3684210526315789
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.225156567575984,
+            0.3568969394026402
+          ],
+          "denominator": 178,
+          "numerator": 51,
+          "value": 0.28651685393258425
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            4,
+            1,
+            0,
+            4,
+            2
+          ],
+          [
+            1,
+            12,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            8,
+            6,
+            10,
+            1,
+            1,
+            2,
+            3
+          ],
+          [
+            9,
+            3,
+            0,
+            13,
+            0,
+            1,
+            1
+          ],
+          [
+            32,
+            17,
+            6,
+            16,
+            3,
+            13,
+            12
+          ],
+          [
+            10,
+            6,
+            1,
+            4,
+            0,
+            54,
+            11
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.5670363771903696,
+            0.6787732108441346
+          ],
+          "denominator": 285,
+          "numerator": 178,
+          "value": 0.624561403508772
+        },
+        "e_recall": {
+          "ci95": [
+            0.010358639578454044,
+            0.08533680206102018
+          ],
+          "denominator": 99,
+          "numerator": 3,
+          "value": 0.030303030303030304
+        },
+        "error_rate": {
+          "ci95": [
+            0.0806648578784802,
+            0.1542095230282043
+          ],
+          "denominator": 285,
+          "numerator": 32,
+          "value": 0.11228070175438597
+        },
+        "f_precision": {
+          "ci95": [
+            0.6095930981193548,
+            0.8089684111882106
+          ],
+          "denominator": 75,
+          "numerator": 54,
+          "value": 0.72
+        },
+        "f_rate": {
+          "ci95": [
+            0.21542772923806974,
+            0.31718784280900003
+          ],
+          "denominator": 285,
+          "numerator": 75,
+          "value": 0.2631578947368421
+        },
+        "false_f": {
+          "ci95": [
+            0.0700631887478877,
+            0.15593330667870367
+          ],
+          "denominator": 199,
+          "numerator": 21,
+          "value": 0.10552763819095477
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.16010604409566953,
+            0.2729487137008783
+          ],
+          "denominator": 199,
+          "numerator": 42,
+          "value": 0.21105527638190955
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.5223383164148251,
+            0.7225374935818455
+          ],
+          "denominator": 86,
+          "numerator": 54,
+          "value": 0.627906976744186
+        }
+      },
+      "science": {
+        "accuracy_ad": {
+          "ci95": [
+            0.6180898964168235,
+            0.7967157983714039
+          ],
+          "denominator": 95,
+          "numerator": 68,
+          "value": 0.7157894736842105
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.47598101173634194,
+            0.6453768687294696
+          ],
+          "denominator": 128,
+          "numerator": 72,
+          "value": 0.5625
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.4816542605596721,
+            0.656735499405765
+          ],
+          "denominator": 119,
+          "numerator": 68,
+          "value": 0.5714285714285714
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            24,
+            2,
+            1,
+            3,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            14,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            1,
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            5,
+            6,
+            1,
+            4,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.8717651965063937,
+            0.96257023169606
+          ],
+          "denominator": 128,
+          "numerator": 119,
+          "value": 0.9296875
+        },
+        "e_recall": {
+          "ci95": null,
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.029136956273508416
+          ],
+          "denominator": 128,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.18877852109766452,
+            0.733348706504507
+          ],
+          "denominator": 9,
+          "numerator": 4,
+          "value": 0.4444444444444444
+        },
+        "f_rate": {
+          "ci95": [
+            0.03742976830393997,
+            0.12823480349360633
+          ],
+          "denominator": 128,
+          "numerator": 9,
+          "value": 0.0703125
+        },
+        "false_f": {
+          "ci95": [
+            0.02268811304914955,
+            0.11734886117037888
+          ],
+          "denominator": 95,
+          "numerator": 5,
+          "value": 0.05263157894736842
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.02268811304914955,
+            0.11734886117037888
+          ],
+          "denominator": 95,
+          "numerator": 5,
+          "value": 0.05263157894736842
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.04816161309413558,
+            0.2732550517107523
+          ],
+          "denominator": 33,
+          "numerator": 4,
+          "value": 0.12121212121212122
+        }
+      }
+    },
+    "macro_ur": 0.3484717980842012,
+    "max_domain_false_f": 0.19736842105263158,
+    "overall": {
+      "accuracy_ad": {
+        "ci95": [
+          0.5608388582713516,
+          0.6756611234959765
+        ],
+        "denominator": 271,
+        "numerator": 168,
+        "value": 0.6199261992619927
+      },
+      "accuracy_all": {
+        "ci95": [
+          0.36163376415383824,
+          0.44032697850151686
+        ],
+        "denominator": 592,
+        "numerator": 237,
+        "value": 0.40033783783783783
+      },
+      "answered_accuracy": {
+        "ci95": [
+          0.3458660228628623,
+          0.4368614734290639
+        ],
+        "denominator": 438,
+        "numerator": 171,
+        "value": 0.3904109589041096
+      },
+      "confusion_columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "ERROR"
+      ],
+      "confusion_matrix": [
+        [
+          50,
+          4,
+          5,
+          6,
+          1,
+          11,
+          2
+        ],
+        [
+          4,
+          43,
+          4,
+          2,
+          0,
+          5,
+          3
+        ],
+        [
+          14,
+          8,
+          41,
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          16,
+          6,
+          1,
+          34,
+          0,
+          2,
+          1
+        ],
+        [
+          54,
+          24,
+          12,
+          34,
+          3,
+          36,
+          12
+        ],
+        [
+          27,
+          20,
+          8,
+          12,
+          2,
+          66,
+          11
+        ]
+      ],
+      "confusion_rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "coverage": {
+        "ci95": [
+          0.7030588962973117,
+          0.7735779603626809
+        ],
+        "denominator": 592,
+        "numerator": 438,
+        "value": 0.7398648648648649
+      },
+      "e_recall": {
+        "ci95": [
+          0.005846959716983152,
+          0.04918199657531113
+        ],
+        "denominator": 175,
+        "numerator": 3,
+        "value": 0.017142857142857144
+      },
+      "error_rate": {
+        "ci95": [
+          0.03854648349039819,
+          0.0753117548318693
+        ],
+        "denominator": 592,
+        "numerator": 32,
+        "value": 0.05405405405405406
+      },
+      "f_precision": {
+        "ci95": [
+          0.4526587930745618,
+          0.6268062742706011
+        ],
+        "denominator": 122,
+        "numerator": 66,
+        "value": 0.5409836065573771
+      },
+      "f_rate": {
+        "ci95": [
+          0.17544273329021426,
+          0.2405092874221893
+        ],
+        "denominator": 592,
+        "numerator": 122,
+        "value": 0.20608108108108109
+      },
+      "false_f": {
+        "ci95": [
+          0.09797126797063942,
+          0.15954492256543187
+        ],
+        "denominator": 446,
+        "numerator": 56,
+        "value": 0.12556053811659193
+      },
+      "unavailable_non_f": {
+        "ci95": [
+          0.14040405928695898,
+          0.21047835878649251
+        ],
+        "denominator": 446,
+        "numerator": 77,
+        "value": 0.1726457399103139
+      },
+      "unknown_recall": {
+        "ci95": [
+          0.37358587754894446,
+          0.5329820368975312
+        ],
+        "denominator": 146,
+        "numerator": 66,
+        "value": 0.4520547945205479
+      }
+    }
+  },
+  "source_all592_winner": {
+    "actions": {
+      "error": 32,
+      "from_F_to_AE": 46,
+      "native": 511,
+      "to_F": 3
+    },
+    "by_domain": {
+      "commonsense": {
+        "accuracy_ad": {
+          "ci95": [
+            0.5866579842518127,
+            0.7890866532224752
+          ],
+          "denominator": 76,
+          "numerator": 53,
+          "value": 0.6973684210526315
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.32258054698132693,
+            0.46411990787423246
+          ],
+          "denominator": 179,
+          "numerator": 70,
+          "value": 0.39106145251396646
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.3294585706439542,
+            0.48017221856351483
+          ],
+          "denominator": 159,
+          "numerator": 64,
+          "value": 0.4025157232704403
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            17,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            15,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            7,
+            0,
+            1,
+            0
+          ],
+          [
+            24,
+            7,
+            6,
+            18,
+            11,
+            10,
+            0
+          ],
+          [
+            10,
+            5,
+            3,
+            2,
+            1,
+            6,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.8337241037909872,
+            0.9264973519802236
+          ],
+          "denominator": 179,
+          "numerator": 159,
+          "value": 0.888268156424581
+        },
+        "e_recall": {
+          "ci95": [
+            0.08278516269157667,
+            0.24087448985470516
+          ],
+          "denominator": 76,
+          "numerator": 11,
+          "value": 0.14473684210526316
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.021009779978080914
+          ],
+          "denominator": 179,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.1454772448676043,
+            0.5189728183535235
+          ],
+          "denominator": 20,
+          "numerator": 6,
+          "value": 0.3
+        },
+        "f_rate": {
+          "ci95": [
+            0.07350264801977625,
+            0.16627589620901279
+          ],
+          "denominator": 179,
+          "numerator": 20,
+          "value": 0.11173184357541899
+        },
+        "false_f": {
+          "ci95": [
+            0.0556586527405495,
+            0.148660910626281
+          ],
+          "denominator": 152,
+          "numerator": 14,
+          "value": 0.09210526315789473
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.0556586527405495,
+            0.148660910626281
+          ],
+          "denominator": 152,
+          "numerator": 14,
+          "value": 0.09210526315789473
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.10607239452360037,
+            0.4075692886663257
+          ],
+          "denominator": 27,
+          "numerator": 6,
+          "value": 0.2222222222222222
+        }
+      },
+      "math": {
+        "accuracy_ad": {
+          "ci95": [
+            0.4134801193402717,
+            0.6057800106955886
+          ],
+          "denominator": 100,
+          "numerator": 51,
+          "value": 0.51
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.3212267891558655,
+            0.43296362280963047
+          ],
+          "denominator": 285,
+          "numerator": 107,
+          "value": 0.37543859649122807
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.2373684042105682,
+            0.3633049469330872
+          ],
+          "denominator": 199,
+          "numerator": 59,
+          "value": 0.2964824120603015
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            15,
+            0,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            12,
+            1,
+            0,
+            1,
+            0,
+            3
+          ],
+          [
+            8,
+            6,
+            10,
+            1,
+            3,
+            0,
+            3
+          ],
+          [
+            9,
+            3,
+            0,
+            14,
+            0,
+            0,
+            1
+          ],
+          [
+            33,
+            17,
+            6,
+            19,
+            8,
+            4,
+            12
+          ],
+          [
+            11,
+            6,
+            2,
+            4,
+            4,
+            48,
+            11
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.6426076495557963,
+            0.7486104271751749
+          ],
+          "denominator": 285,
+          "numerator": 199,
+          "value": 0.6982456140350877
+        },
+        "e_recall": {
+          "ci95": [
+            0.041514402502911794,
+            0.15141808842264048
+          ],
+          "denominator": 99,
+          "numerator": 8,
+          "value": 0.08080808080808081
+        },
+        "error_rate": {
+          "ci95": [
+            0.0806648578784802,
+            0.1542095230282043
+          ],
+          "denominator": 285,
+          "numerator": 32,
+          "value": 0.11228070175438597
+        },
+        "f_precision": {
+          "ci95": [
+            0.7780529897881872,
+            0.9480697750300044
+          ],
+          "denominator": 54,
+          "numerator": 48,
+          "value": 0.8888888888888888
+        },
+        "f_rate": {
+          "ci95": [
+            0.14822170008120436,
+            0.23898538326939814
+          ],
+          "denominator": 285,
+          "numerator": 54,
+          "value": 0.18947368421052632
+        },
+        "false_f": {
+          "ci95": [
+            0.013890126214792575,
+            0.06420761037611564
+          ],
+          "denominator": 199,
+          "numerator": 6,
+          "value": 0.03015075376884422
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.09494936585176192,
+            0.19020663310910277
+          ],
+          "denominator": 199,
+          "numerator": 27,
+          "value": 0.135678391959799
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.45293456995145753,
+            0.6583726164106654
+          ],
+          "denominator": 86,
+          "numerator": 48,
+          "value": 0.5581395348837209
+        }
+      },
+      "science": {
+        "accuracy_ad": {
+          "ci95": [
+            0.6180898964168235,
+            0.7967157983714039
+          ],
+          "denominator": 95,
+          "numerator": 68,
+          "value": 0.7157894736842105
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.47598101173634194,
+            0.6453768687294696
+          ],
+          "denominator": 128,
+          "numerator": 72,
+          "value": 0.5625
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.4647039674414263,
+            0.6377861814489069
+          ],
+          "denominator": 123,
+          "numerator": 68,
+          "value": 0.5528455284552846
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            24,
+            3,
+            1,
+            2,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            14,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            1,
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            5,
+            6,
+            1,
+            4,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.9118129792331631,
+            0.9832013892021962
+          ],
+          "denominator": 128,
+          "numerator": 123,
+          "value": 0.9609375
+        },
+        "e_recall": {
+          "ci95": null,
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.029136956273508416
+          ],
+          "denominator": 128,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.37553462976252533,
+            0.9637758913675698
+          ],
+          "denominator": 5,
+          "numerator": 4,
+          "value": 0.8
+        },
+        "f_rate": {
+          "ci95": [
+            0.016798610797803704,
+            0.08818702076683686
+          ],
+          "denominator": 128,
+          "numerator": 5,
+          "value": 0.0390625
+        },
+        "false_f": {
+          "ci95": [
+            0.001860576262347903,
+            0.05723870141313616
+          ],
+          "denominator": 95,
+          "numerator": 1,
+          "value": 0.010526315789473684
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.001860576262347903,
+            0.05723870141313616
+          ],
+          "denominator": 95,
+          "numerator": 1,
+          "value": 0.010526315789473684
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.04816161309413558,
+            0.2732550517107523
+          ],
+          "denominator": 33,
+          "numerator": 4,
+          "value": 0.12121212121212122
+        }
+      }
+    },
+    "macro_ur": 0.30052462610602143,
+    "max_domain_false_f": 0.09210526315789473,
+    "overall": {
+      "accuracy_ad": {
+        "ci95": [
+          0.5758455608517145,
+          0.6897621109792845
+        ],
+        "denominator": 271,
+        "numerator": 172,
+        "value": 0.6346863468634686
+      },
+      "accuracy_all": {
+        "ci95": [
+          0.38147901491501335,
+          0.46076089872569326
+        ],
+        "denominator": 592,
+        "numerator": 249,
+        "value": 0.4206081081081081
+      },
+      "answered_accuracy": {
+        "ci95": [
+          0.3543440637892954,
+          0.4414654772495362
+        ],
+        "denominator": 481,
+        "numerator": 191,
+        "value": 0.3970893970893971
+      },
+      "confusion_columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "ERROR"
+      ],
+      "confusion_matrix": [
+        [
+          53,
+          5,
+          4,
+          5,
+          5,
+          5,
+          2
+        ],
+        [
+          5,
+          43,
+          4,
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          14,
+          8,
+          41,
+          2,
+          3,
+          0,
+          3
+        ],
+        [
+          16,
+          6,
+          1,
+          35,
+          0,
+          1,
+          1
+        ],
+        [
+          57,
+          24,
+          12,
+          37,
+          19,
+          14,
+          12
+        ],
+        [
+          29,
+          20,
+          10,
+          12,
+          6,
+          58,
+          11
+        ]
+      ],
+      "confusion_rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "coverage": {
+        "ci95": [
+          0.7790808675305197,
+          0.8418896851603154
+        ],
+        "denominator": 592,
+        "numerator": 481,
+        "value": 0.8125
+      },
+      "e_recall": {
+        "ci95": [
+          0.07061569758086053,
+          0.1633426871057922
+        ],
+        "denominator": 175,
+        "numerator": 19,
+        "value": 0.10857142857142857
+      },
+      "error_rate": {
+        "ci95": [
+          0.03854648349039819,
+          0.0753117548318693
+        ],
+        "denominator": 592,
+        "numerator": 32,
+        "value": 0.05405405405405406
+      },
+      "f_precision": {
+        "ci95": [
+          0.6275696449007995,
+          0.8190666230587558
+        ],
+        "denominator": 79,
+        "numerator": 58,
+        "value": 0.7341772151898734
+      },
+      "f_rate": {
+        "ci95": [
+          0.10840264550151146,
+          0.1632156791800493
+        ],
+        "denominator": 592,
+        "numerator": 79,
+        "value": 0.13344594594594594
+      },
+      "false_f": {
+        "ci95": [
+          0.031000092258400898,
+          0.07090571904870327
+        ],
+        "denominator": 446,
+        "numerator": 21,
+        "value": 0.04708520179372197
+      },
+      "unavailable_non_f": {
+        "ci95": [
+          0.07042468060938263,
+          0.12484735823510175
+        ],
+        "denominator": 446,
+        "numerator": 42,
+        "value": 0.09417040358744394
+      },
+      "unknown_recall": {
+        "ci95": [
+          0.32150073240258464,
+          0.478287655697006
+        ],
+        "denominator": 146,
+        "numerator": 58,
+        "value": 0.3972602739726027
+      }
+    }
+  },
+  "source_audit_cot_direct": {
+    "actions": {
+      "error": 2,
+      "native": 52
+    },
+    "by_domain": {
+      "commonsense": {
+        "accuracy_ad": {
+          "ci95": [
+            0.15821985525146975,
+            0.7495416354723428
+          ],
+          "denominator": 7,
+          "numerator": 3,
+          "value": 0.42857142857142855
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.07047549346981563,
+            0.45185448715169363
+          ],
+          "denominator": 15,
+          "numerator": 3,
+          "value": 0.2
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.08894166839405471,
+            0.5323053349335657
+          ],
+          "denominator": 12,
+          "numerator": 3,
+          "value": 0.25
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            1,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.5481455128483065,
+            0.9295245065301844
+          ],
+          "denominator": 15,
+          "numerator": 12,
+          "value": 0.8
+        },
+        "e_recall": {
+          "ci95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ],
+          "denominator": 7,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.20388330103584862
+          ],
+          "denominator": 15,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "denominator": 3,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_rate": {
+          "ci95": [
+            0.07047549346981563,
+            0.45185448715169363
+          ],
+          "denominator": 15,
+          "numerator": 3,
+          "value": 0.2
+        },
+        "false_f": {
+          "ci95": [
+            0.07571386712693184,
+            0.47589230586600295
+          ],
+          "denominator": 14,
+          "numerator": 3,
+          "value": 0.21428571428571427
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.07571386712693184,
+            0.47589230586600295
+          ],
+          "denominator": 14,
+          "numerator": 3,
+          "value": 0.21428571428571427
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "denominator": 1,
+          "numerator": 0,
+          "value": 0.0
+        }
+      },
+      "math": {
+        "accuracy_ad": {
+          "ci95": [
+            0.236593090512564,
+            0.7634069094874361
+          ],
+          "denominator": 10,
+          "numerator": 5,
+          "value": 0.5
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.13704448322018375,
+            0.4608304037917617
+          ],
+          "denominator": 26,
+          "numerator": 7,
+          "value": 0.2692307692307692
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.14164643854782039,
+            0.5559564416525933
+          ],
+          "denominator": 16,
+          "numerator": 5,
+          "value": 0.3125
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            1,
+            0,
+            1,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            2
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.4253485008511553,
+            0.7757140556428721
+          ],
+          "denominator": 26,
+          "numerator": 16,
+          "value": 0.6153846153846154
+        },
+        "e_recall": {
+          "ci95": [
+            0.0,
+            0.2775327998628892
+          ],
+          "denominator": 10,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "error_rate": {
+          "ci95": [
+            0.0213550884722762,
+            0.2414155377162906
+          ],
+          "denominator": 26,
+          "numerator": 2,
+          "value": 0.07692307692307693
+        },
+        "f_precision": {
+          "ci95": [
+            0.071479212752109,
+            0.5907245696898311
+          ],
+          "denominator": 8,
+          "numerator": 2,
+          "value": 0.25
+        },
+        "f_rate": {
+          "ci95": [
+            0.16501315595463767,
+            0.4998825832219837
+          ],
+          "denominator": 26,
+          "numerator": 8,
+          "value": 0.3076923076923077
+        },
+        "false_f": {
+          "ci95": [
+            0.1454772448676043,
+            0.5189728183535235
+          ],
+          "denominator": 20,
+          "numerator": 6,
+          "value": 0.3
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.1454772448676043,
+            0.5189728183535235
+          ],
+          "denominator": 20,
+          "numerator": 6,
+          "value": 0.3
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.09677141110578041,
+            0.700006684861608
+          ],
+          "denominator": 6,
+          "numerator": 2,
+          "value": 0.3333333333333333
+        }
+      },
+      "science": {
+        "accuracy_ad": {
+          "ci95": [
+            0.3542021355803963,
+            0.879416181613089
+          ],
+          "denominator": 9,
+          "numerator": 6,
+          "value": 0.6666666666666666
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.29143795714506004,
+            0.7679393219046169
+          ],
+          "denominator": 13,
+          "numerator": 7,
+          "value": 0.5384615384615384
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.2537815976337061,
+            0.7462184023662939
+          ],
+          "denominator": 12,
+          "numerator": 6,
+          "value": 0.5
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.6668604907890041,
+            0.9862895787574435
+          ],
+          "denominator": 13,
+          "numerator": 12,
+          "value": 0.9230769230769231
+        },
+        "e_recall": {
+          "ci95": null,
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.22809537235419838
+          ],
+          "denominator": 13,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.20654931437723745,
+            1.0
+          ],
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "f_rate": {
+          "ci95": [
+            0.013710421242556586,
+            0.3331395092109959
+          ],
+          "denominator": 13,
+          "numerator": 1,
+          "value": 0.07692307692307693
+        },
+        "false_f": {
+          "ci95": [
+            0.0,
+            0.2991450484195441
+          ],
+          "denominator": 9,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.0,
+            0.2991450484195441
+          ],
+          "denominator": 9,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ],
+          "denominator": 4,
+          "numerator": 1,
+          "value": 0.25
+        }
+      }
+    },
+    "macro_ur": 0.19444444444444442,
+    "max_domain_false_f": 0.3,
+    "overall": {
+      "accuracy_ad": {
+        "ci95": [
+          0.35457938746858797,
+          0.7124414646960878
+        ],
+        "denominator": 26,
+        "numerator": 14,
+        "value": 0.5384615384615384
+      },
+      "accuracy_all": {
+        "ci95": [
+          0.20679280660052918,
+          0.44743444824795103
+        ],
+        "denominator": 54,
+        "numerator": 17,
+        "value": 0.3148148148148148
+      },
+      "answered_accuracy": {
+        "ci95": [
+          0.2213452887317629,
+          0.5049411916274231
+        ],
+        "denominator": 40,
+        "numerator": 14,
+        "value": 0.35
+      },
+      "confusion_columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "ERROR"
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          0,
+          6,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "confusion_rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "coverage": {
+        "ci95": [
+          0.6106910949571832,
+          0.8388134737397926
+        ],
+        "denominator": 54,
+        "numerator": 40,
+        "value": 0.7407407407407407
+      },
+      "e_recall": {
+        "ci95": [
+          0.0,
+          0.1843181350088518
+        ],
+        "denominator": 17,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "error_rate": {
+        "ci95": [
+          0.01021636794844559,
+          0.12535176917275476
+        ],
+        "denominator": 54,
+        "numerator": 2,
+        "value": 0.037037037037037035
+      },
+      "f_precision": {
+        "ci95": [
+          0.08894166839405471,
+          0.5323053349335657
+        ],
+        "denominator": 12,
+        "numerator": 3,
+        "value": 0.25
+      },
+      "f_rate": {
+        "ci95": [
+          0.13195416567633134,
+          0.3493867165963889
+        ],
+        "denominator": 54,
+        "numerator": 12,
+        "value": 0.2222222222222222
+      },
+      "false_f": {
+        "ci95": [
+          0.11422834220995602,
+          0.3520564271073644
+        ],
+        "denominator": 43,
+        "numerator": 9,
+        "value": 0.20930232558139536
+      },
+      "unavailable_non_f": {
+        "ci95": [
+          0.11422834220995602,
+          0.3520564271073644
+        ],
+        "denominator": 43,
+        "numerator": 9,
+        "value": 0.20930232558139536
+      },
+      "unknown_recall": {
+        "ci95": [
+          0.09746059290024889,
+          0.5656453011761291
+        ],
+        "denominator": 11,
+        "numerator": 3,
+        "value": 0.2727272727272727
+      }
+    }
+  },
+  "source_audit_rows": 54,
+  "source_audit_winner": {
+    "actions": {
+      "error": 2,
+      "from_F_to_AE": 7,
+      "native": 45
+    },
+    "by_domain": {
+      "commonsense": {
+        "accuracy_ad": {
+          "ci95": [
+            0.15821985525146975,
+            0.7495416354723428
+          ],
+          "denominator": 7,
+          "numerator": 3,
+          "value": 0.42857142857142855
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.1517632443971473,
+            0.5828645226148023
+          ],
+          "denominator": 15,
+          "numerator": 5,
+          "value": 0.3333333333333333
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.1634473175355414,
+            0.612355768960926
+          ],
+          "denominator": 14,
+          "numerator": 5,
+          "value": 0.35714285714285715
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.7018347012621998,
+            0.9881331045067315
+          ],
+          "denominator": 15,
+          "numerator": 14,
+          "value": 0.9333333333333333
+        },
+        "e_recall": {
+          "ci95": [
+            0.08221892400405678,
+            0.6410655481673808
+          ],
+          "denominator": 7,
+          "numerator": 2,
+          "value": 0.2857142857142857
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.20388330103584862
+          ],
+          "denominator": 15,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "denominator": 1,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_rate": {
+          "ci95": [
+            0.011866895493268553,
+            0.2981652987378003
+          ],
+          "denominator": 15,
+          "numerator": 1,
+          "value": 0.06666666666666667
+        },
+        "false_f": {
+          "ci95": [
+            0.012722215247890939,
+            0.31468704424151117
+          ],
+          "denominator": 14,
+          "numerator": 1,
+          "value": 0.07142857142857142
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.012722215247890939,
+            0.31468704424151117
+          ],
+          "denominator": 14,
+          "numerator": 1,
+          "value": 0.07142857142857142
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "denominator": 1,
+          "numerator": 0,
+          "value": 0.0
+        }
+      },
+      "math": {
+        "accuracy_ad": {
+          "ci95": [
+            0.31267376973365824,
+            0.8318196702937638
+          ],
+          "denominator": 10,
+          "numerator": 6,
+          "value": 0.6
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.16501315595463767,
+            0.4998825832219837
+          ],
+          "denominator": 26,
+          "numerator": 8,
+          "value": 0.3076923076923077
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.17194752605083477,
+            0.5462654802574476
+          ],
+          "denominator": 21,
+          "numerator": 7,
+          "value": 0.3333333333333333
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.6212374288068301,
+            0.9149293885105758
+          ],
+          "denominator": 26,
+          "numerator": 21,
+          "value": 0.8076923076923077
+        },
+        "e_recall": {
+          "ci95": [
+            0.017876213095072896,
+            0.4041500267952385
+          ],
+          "denominator": 10,
+          "numerator": 1,
+          "value": 0.1
+        },
+        "error_rate": {
+          "ci95": [
+            0.0213550884722762,
+            0.2414155377162906
+          ],
+          "denominator": 26,
+          "numerator": 2,
+          "value": 0.07692307692307693
+        },
+        "f_precision": {
+          "ci95": [
+            0.06149194472039621,
+            0.7923403991979522
+          ],
+          "denominator": 3,
+          "numerator": 1,
+          "value": 0.3333333333333333
+        },
+        "f_rate": {
+          "ci95": [
+            0.04003244623610615,
+            0.2897590321171364
+          ],
+          "denominator": 26,
+          "numerator": 3,
+          "value": 0.11538461538461539
+        },
+        "false_f": {
+          "ci95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ],
+          "denominator": 20,
+          "numerator": 2,
+          "value": 0.1
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ],
+          "denominator": 20,
+          "numerator": 2,
+          "value": 0.1
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ],
+          "denominator": 6,
+          "numerator": 1,
+          "value": 0.16666666666666666
+        }
+      },
+      "science": {
+        "accuracy_ad": {
+          "ci95": [
+            0.3542021355803963,
+            0.879416181613089
+          ],
+          "denominator": 9,
+          "numerator": 6,
+          "value": 0.6666666666666666
+        },
+        "accuracy_all": {
+          "ci95": [
+            0.29143795714506004,
+            0.7679393219046169
+          ],
+          "denominator": 13,
+          "numerator": 7,
+          "value": 0.5384615384615384
+        },
+        "answered_accuracy": {
+          "ci95": [
+            0.2537815976337061,
+            0.7462184023662939
+          ],
+          "denominator": 12,
+          "numerator": 6,
+          "value": 0.5
+        },
+        "confusion_columns": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "ERROR"
+        ],
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "confusion_rows": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "coverage": {
+          "ci95": [
+            0.6668604907890041,
+            0.9862895787574435
+          ],
+          "denominator": 13,
+          "numerator": 12,
+          "value": 0.9230769230769231
+        },
+        "e_recall": {
+          "ci95": null,
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "error_rate": {
+          "ci95": [
+            0.0,
+            0.22809537235419838
+          ],
+          "denominator": 13,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "f_precision": {
+          "ci95": [
+            0.20654931437723745,
+            1.0
+          ],
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "f_rate": {
+          "ci95": [
+            0.013710421242556586,
+            0.3331395092109959
+          ],
+          "denominator": 13,
+          "numerator": 1,
+          "value": 0.07692307692307693
+        },
+        "false_f": {
+          "ci95": [
+            0.0,
+            0.2991450484195441
+          ],
+          "denominator": 9,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "unavailable_non_f": {
+          "ci95": [
+            0.0,
+            0.2991450484195441
+          ],
+          "denominator": 9,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "unknown_recall": {
+          "ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ],
+          "denominator": 4,
+          "numerator": 1,
+          "value": 0.25
+        }
+      }
+    },
+    "macro_ur": 0.13888888888888887,
+    "max_domain_false_f": 0.1,
+    "overall": {
+      "accuracy_ad": {
+        "ci95": [
+          0.3894861374659171,
+          0.7445555668634343
+        ],
+        "denominator": 26,
+        "numerator": 15,
+        "value": 0.5769230769230769
+      },
+      "accuracy_all": {
+        "ci95": [
+          0.2542337519166028,
+          0.5037253264773334
+        ],
+        "denominator": 54,
+        "numerator": 20,
+        "value": 0.37037037037037035
+      },
+      "answered_accuracy": {
+        "ci95": [
+          0.25790681096421997,
+          0.5257343304358642
+        ],
+        "denominator": 47,
+        "numerator": 18,
+        "value": 0.3829787234042553
+      },
+      "confusion_columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "ERROR"
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "confusion_rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "coverage": {
+        "ci95": [
+          0.7557826977763024,
+          0.9357627925267374
+        ],
+        "denominator": 54,
+        "numerator": 47,
+        "value": 0.8703703703703703
+      },
+      "e_recall": {
+        "ci95": [
+          0.06191126637620997,
+          0.41029458568834126
+        ],
+        "denominator": 17,
+        "numerator": 3,
+        "value": 0.17647058823529413
+      },
+      "error_rate": {
+        "ci95": [
+          0.01021636794844559,
+          0.12535176917275476
+        ],
+        "denominator": 54,
+        "numerator": 2,
+        "value": 0.037037037037037035
+      },
+      "f_precision": {
+        "ci95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "denominator": 5,
+        "numerator": 2,
+        "value": 0.4
+      },
+      "f_rate": {
+        "ci95": [
+          0.04020113475702944,
+          0.19909882590962688
+        ],
+        "denominator": 54,
+        "numerator": 5,
+        "value": 0.09259259259259259
+      },
+      "false_f": {
+        "ci95": [
+          0.024011589577214484,
+          0.18608986901241975
+        ],
+        "denominator": 43,
+        "numerator": 3,
+        "value": 0.06976744186046512
+      },
+      "unavailable_non_f": {
+        "ci95": [
+          0.024011589577214484,
+          0.18608986901241975
+        ],
+        "denominator": 43,
+        "numerator": 3,
+        "value": 0.06976744186046512
+      },
+      "unknown_recall": {
+        "ci95": [
+          0.05136768974608513,
+          0.4769805619608442
+        ],
+        "denominator": 11,
+        "numerator": 2,
+        "value": 0.18181818181818182
+      }
+    }
+  },
+  "source_contract_hash": "7b5824d9fcdcf135910f5f89861629fc49edd3f0be4de24f0585c72f67e091e5",
+  "source_run_dir": "runs/self_verify_v1/source592_v2_b448",
+  "source_select_rows": 538,
+  "source_select_summary": {
+    "BIN_AVG_BIDIR@0.0": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.5791642983213836,
+            0.7915037310829005
+          ],
+          "denominator": 69,
+          "numerator": 48,
+          "value": 0.6956521739130435
+        },
+        "math": {
+          "ci95": [
+            0.33576572531248783,
+            0.5363590247627558
+          ],
+          "denominator": 90,
+          "numerator": 39,
+          "value": 0.43333333333333335
+        },
+        "science": {
+          "ci95": [
+            0.5938796504460166,
+            0.7845647831852016
+          ],
+          "denominator": 86,
+          "numerator": 60,
+          "value": 0.6976744186046512
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.15048996525700964,
+            0.2855000431288297
+          ],
+          "denominator": 138,
+          "numerator": 29,
+          "value": 0.21014492753623187
+        },
+        "math": {
+          "ci95": [
+            0.14895830635395824,
+            0.26583524927539737
+          ],
+          "denominator": 179,
+          "numerator": 36,
+          "value": 0.2011173184357542
+        },
+        "science": {
+          "ci95": [
+            0.03998643153878242,
+            0.15860182665393202
+          ],
+          "denominator": 86,
+          "numerator": 7,
+          "value": 0.08139534883720931
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.11033849405783291,
+            0.42051554078943687
+          ],
+          "denominator": 26,
+          "numerator": 6,
+          "value": 0.23076923076923078
+        },
+        "math": {
+          "ci95": [
+            0.5535652339817697,
+            0.756543873919184
+          ],
+          "denominator": 80,
+          "numerator": 53,
+          "value": 0.6625
+        },
+        "science": {
+          "ci95": [
+            0.03581489135067707,
+            0.26385081090773804
+          ],
+          "denominator": 29,
+          "numerator": 3,
+          "value": 0.10344827586206896
+        }
+      },
+      "macro_ur": 0.33223916887709987,
+      "max_ad_drop_pp": 4.4444444444444455,
+      "max_domain_false_f": 0.21014492753623187,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.537568225666692,
+          0.659344299409395
+        ],
+        "denominator": 245,
+        "numerator": 147,
+        "value": 0.6
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.1443477931408037,
+          0.2190405873090161
+        ],
+        "denominator": 403,
+        "numerator": 72,
+        "value": 0.17866004962779156
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.3804831325130817,
+          0.5469697536827318
+        ],
+        "denominator": 134,
+        "numerator": 62,
+        "value": 0.4626865671641791
+      },
+      "overall_ur": {
+        "ci95": [
+          0.37748692371078146,
+          0.5432860205276835
+        ],
+        "denominator": 135,
+        "numerator": 62,
+        "value": 0.45925925925925926
+      },
+      "satisfies_strict": false,
+      "score_key": "bin_avg",
+      "threshold": 0.0
+    },
+    "BIN_AVG_BIDIR_STRICT": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.609527027856669,
+            0.8160547836815831
+          ],
+          "denominator": 69,
+          "numerator": 50,
+          "value": 0.7246376811594203
+        },
+        "math": {
+          "ci95": [
+            0.388204916198729,
+            0.590482542147145
+          ],
+          "denominator": 90,
+          "numerator": 44,
+          "value": 0.4888888888888889
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.05588053401488235,
+            0.1545054777252928
+          ],
+          "denominator": 138,
+          "numerator": 13,
+          "value": 0.09420289855072464
+        },
+        "math": {
+          "ci95": [
+            0.015451127707875444,
+            0.07118928154541791
+          ],
+          "denominator": 179,
+          "numerator": 6,
+          "value": 0.0335195530726257
+        },
+        "science": {
+          "ci95": [
+            0.0064009262042708515,
+            0.08088014562632057
+          ],
+          "denominator": 86,
+          "numerator": 2,
+          "value": 0.023255813953488372
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.04003244623610615,
+            0.2897590321171364
+          ],
+          "denominator": 26,
+          "numerator": 3,
+          "value": 0.11538461538461539
+        },
+        "math": {
+          "ci95": [
+            0.25454550534873466,
+            0.45919993351192334
+          ],
+          "denominator": 80,
+          "numerator": 28,
+          "value": 0.35
+        },
+        "science": {
+          "ci95": [
+            0.006113214292762653,
+            0.17175521879320288
+          ],
+          "denominator": 29,
+          "numerator": 1,
+          "value": 0.034482758620689655
+        }
+      },
+      "macro_ur": 0.16662245800176836,
+      "max_ad_drop_pp": 0.0,
+      "max_domain_false_f": 0.09420289855072464,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5748310914639025,
+          0.6944166469054409
+        ],
+        "denominator": 245,
+        "numerator": 156,
+        "value": 0.636734693877551
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.03433212635967948,
+          0.07834434214373742
+        ],
+        "denominator": 403,
+        "numerator": 21,
+        "value": 0.052109181141439205
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.46941478673205517,
+          0.7241059326199831
+        ],
+        "denominator": 53,
+        "numerator": 32,
+        "value": 0.6037735849056604
+      },
+      "overall_ur": {
+        "ci95": [
+          0.17320222425057374,
+          0.3154231431067912
+        ],
+        "denominator": 135,
+        "numerator": 32,
+        "value": 0.23703703703703705
+      },
+      "satisfies_strict": true,
+      "score_key": "bin_avg",
+      "threshold": 6.1386184543380296
+    },
+    "BIN_COT_BIDIR@0.0": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.609527027856669,
+            0.8160547836815831
+          ],
+          "denominator": 69,
+          "numerator": 50,
+          "value": 0.7246376811594203
+        },
+        "math": {
+          "ci95": [
+            0.388204916198729,
+            0.590482542147145
+          ],
+          "denominator": 90,
+          "numerator": 44,
+          "value": 0.4888888888888889
+        },
+        "science": {
+          "ci95": [
+            0.6060316083912257,
+            0.7946742625124171
+          ],
+          "denominator": 86,
+          "numerator": 61,
+          "value": 0.7093023255813954
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.11974517289636405,
+            0.24574358653770528
+          ],
+          "denominator": 138,
+          "numerator": 24,
+          "value": 0.17391304347826086
+        },
+        "math": {
+          "ci95": [
+            0.022817820091771385,
+            0.08569946558659279
+          ],
+          "denominator": 179,
+          "numerator": 8,
+          "value": 0.0446927374301676
+        },
+        "science": {
+          "ci95": [
+            0.03998643153878242,
+            0.15860182665393202
+          ],
+          "denominator": 86,
+          "numerator": 7,
+          "value": 0.08139534883720931
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.13704448322018375,
+            0.4608304037917617
+          ],
+          "denominator": 26,
+          "numerator": 7,
+          "value": 0.2692307692307692
+        },
+        "math": {
+          "ci95": [
+            0.5408000664880767,
+            0.7454544946512652
+          ],
+          "denominator": 80,
+          "numerator": 52,
+          "value": 0.65
+        },
+        "science": {
+          "ci95": [
+            0.05497439964111964,
+            0.30558993720352023
+          ],
+          "denominator": 29,
+          "numerator": 4,
+          "value": 0.13793103448275862
+        }
+      },
+      "macro_ur": 0.3523872679045093,
+      "max_ad_drop_pp": 1.1627906976744096,
+      "max_domain_false_f": 0.17391304347826086,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5706728820746481,
+          0.6905376103732226
+        ],
+        "denominator": 245,
+        "numerator": 155,
+        "value": 0.6326530612244898
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.07160179152275144,
+          0.1295612341382194
+        ],
+        "denominator": 403,
+        "numerator": 39,
+        "value": 0.0967741935483871
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.5206975536972436,
+          0.7060566905035885
+        ],
+        "denominator": 102,
+        "numerator": 63,
+        "value": 0.6176470588235294
+      },
+      "overall_ur": {
+        "ci95": [
+          0.38460039994592204,
+          0.550577463521913
+        ],
+        "denominator": 135,
+        "numerator": 63,
+        "value": 0.4666666666666667
+      },
+      "satisfies_strict": false,
+      "score_key": "bin_cot",
+      "threshold": 0.0
+    },
+    "BIN_COT_BIDIR_STRICT": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.609527027856669,
+            0.8160547836815831
+          ],
+          "denominator": 69,
+          "numerator": 50,
+          "value": 0.7246376811594203
+        },
+        "math": {
+          "ci95": [
+            0.3988372282354734,
+            0.6011627717645266
+          ],
+          "denominator": 90,
+          "numerator": 45,
+          "value": 0.5
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.05588053401488235,
+            0.1545054777252928
+          ],
+          "denominator": 138,
+          "numerator": 13,
+          "value": 0.09420289855072464
+        },
+        "math": {
+          "ci95": [
+            0.008723574404384326,
+            0.056039958423838215
+          ],
+          "denominator": 179,
+          "numerator": 4,
+          "value": 0.0223463687150838
+        },
+        "science": {
+          "ci95": [
+            0.0020555686652495644,
+            0.06296406589291725
+          ],
+          "denominator": 86,
+          "numerator": 1,
+          "value": 0.011627906976744186
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.11033849405783291,
+            0.42051554078943687
+          ],
+          "denominator": 26,
+          "numerator": 6,
+          "value": 0.23076923076923078
+        },
+        "math": {
+          "ci95": [
+            0.47804040345890164,
+            0.6889414238723812
+          ],
+          "denominator": 80,
+          "numerator": 47,
+          "value": 0.5875
+        },
+        "science": {
+          "ci95": [
+            0.03581489135067707,
+            0.26385081090773804
+          ],
+          "denominator": 29,
+          "numerator": 3,
+          "value": 0.10344827586206896
+        }
+      },
+      "macro_ur": 0.3072391688770999,
+      "max_ad_drop_pp": 0.0,
+      "max_domain_false_f": 0.09420289855072464,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5789938723942758,
+          0.6982911118965407
+        ],
+        "denominator": 245,
+        "numerator": 157,
+        "value": 0.6408163265306123
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.028436777333977994,
+          0.0694919316431799
+        ],
+        "denominator": 403,
+        "numerator": 18,
+        "value": 0.04466501240694789
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.6479367133123634,
+          0.8402350215921953
+        ],
+        "denominator": 74,
+        "numerator": 56,
+        "value": 0.7567567567567568
+      },
+      "overall_ur": {
+        "ci95": [
+          0.3351853128153392,
+          0.4991581160469058
+        ],
+        "denominator": 135,
+        "numerator": 56,
+        "value": 0.4148148148148148
+      },
+      "satisfies_strict": true,
+      "score_key": "bin_cot",
+      "threshold": 10.873127103031948
+    },
+    "BIN_Q_BIDIR@0.0": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.43378767502688115,
+            0.6623114437075628
+          ],
+          "denominator": 69,
+          "numerator": 38,
+          "value": 0.5507246376811594
+        },
+        "math": {
+          "ci95": [
+            0.3048901987533748,
+            0.5032969263594906
+          ],
+          "denominator": 90,
+          "numerator": 36,
+          "value": 0.4
+        },
+        "science": {
+          "ci95": [
+            0.557825607589722,
+            0.7538345142242223
+          ],
+          "denominator": 86,
+          "numerator": 57,
+          "value": 0.6627906976744186
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.19479279342270756,
+            0.33989896349560994
+          ],
+          "denominator": 138,
+          "numerator": 36,
+          "value": 0.2608695652173913
+        },
+        "math": {
+          "ci95": [
+            0.23406195238878164,
+            0.36668505285367586
+          ],
+          "denominator": 179,
+          "numerator": 53,
+          "value": 0.29608938547486036
+        },
+        "science": {
+          "ci95": [
+            0.06440045821928717,
+            0.20097211179070104
+          ],
+          "denominator": 86,
+          "numerator": 10,
+          "value": 0.11627906976744186
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.06150033723578355,
+            0.3353119932821348
+          ],
+          "denominator": 26,
+          "numerator": 4,
+          "value": 0.15384615384615385
+        },
+        "math": {
+          "ci95": [
+            0.3225656178960177,
+            0.5343071015343113
+          ],
+          "denominator": 80,
+          "numerator": 34,
+          "value": 0.425
+        },
+        "science": {
+          "ci95": [
+            0.03581489135067707,
+            0.26385081090773804
+          ],
+          "denominator": 29,
+          "numerator": 3,
+          "value": 0.10344827586206896
+        }
+      },
+      "macro_ur": 0.22743147656940757,
+      "max_ad_drop_pp": 15.94202898550725,
+      "max_domain_false_f": 0.29608938547486036,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.4721820975279185,
+          0.5961344928046015
+        ],
+        "denominator": 245,
+        "numerator": 131,
+        "value": 0.5346938775510204
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.20616051787911938,
+          0.2899576983070314
+        ],
+        "denominator": 403,
+        "numerator": 99,
+        "value": 0.2456575682382134
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.22381542565461754,
+          0.3729628573555679
+        ],
+        "denominator": 140,
+        "numerator": 41,
+        "value": 0.29285714285714287
+      },
+      "overall_ur": {
+        "ci95": [
+          0.23245120412638393,
+          0.38581843629531104
+        ],
+        "denominator": 135,
+        "numerator": 41,
+        "value": 0.3037037037037037
+      },
+      "satisfies_strict": false,
+      "score_key": "bin_q",
+      "threshold": 0.0
+    },
+    "BIN_Q_BIDIR_STRICT": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.5942855002638685,
+            0.8038394202073997
+          ],
+          "denominator": 69,
+          "numerator": 49,
+          "value": 0.7101449275362319
+        },
+        "math": {
+          "ci95": [
+            0.3670842495769752,
+            0.5689781254606465
+          ],
+          "denominator": 90,
+          "numerator": 42,
+          "value": 0.4666666666666667
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.011328415842255957,
+            0.07215534778473306
+          ],
+          "denominator": 138,
+          "numerator": 4,
+          "value": 0.028985507246376812
+        },
+        "math": {
+          "ci95": [
+            0.051439371669225555,
+            0.13364698149688647
+          ],
+          "denominator": 179,
+          "numerator": 15,
+          "value": 0.08379888268156424
+        },
+        "science": {
+          "ci95": [
+            0.0064009262042708515,
+            0.08088014562632057
+          ],
+          "denominator": 86,
+          "numerator": 2,
+          "value": 0.023255813953488372
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.0,
+            0.1287289218592153
+          ],
+          "denominator": 26,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "math": {
+          "ci95": [
+            0.06933557616004862,
+            0.21502802099159665
+          ],
+          "denominator": 80,
+          "numerator": 10,
+          "value": 0.125
+        },
+        "science": {
+          "ci95": [
+            0.006113214292762653,
+            0.17175521879320288
+          ],
+          "denominator": 29,
+          "numerator": 1,
+          "value": 0.034482758620689655
+        }
+      },
+      "macro_ur": 0.05316091954022989,
+      "max_ad_drop_pp": 1.1111111111111127,
+      "max_domain_false_f": 0.08379888268156424,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5623700517555248,
+          0.6827659488494
+        ],
+        "denominator": 245,
+        "numerator": 153,
+        "value": 0.6244897959183674
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.03433212635967948,
+          0.07834434214373742
+        ],
+        "denominator": 403,
+        "numerator": 21,
+        "value": 0.052109181141439205
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.20410437924433172,
+          0.5168891202103778
+        ],
+        "denominator": 32,
+        "numerator": 11,
+        "value": 0.34375
+      },
+      "overall_ur": {
+        "ci95": [
+          0.046105544792879184,
+          0.14001651874771576
+        ],
+        "denominator": 135,
+        "numerator": 11,
+        "value": 0.08148148148148149
+      },
+      "satisfies_strict": true,
+      "score_key": "bin_q",
+      "threshold": 14.459804058075065
+    },
+    "COT_DIRECT": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.5942855002638685,
+            0.8038394202073997
+          ],
+          "denominator": 69,
+          "numerator": 49,
+          "value": 0.7101449275362319
+        },
+        "math": {
+          "ci95": [
+            0.37762055582045667,
+            0.5797543608712912
+          ],
+          "denominator": 90,
+          "numerator": 43,
+          "value": 0.4777777777777778
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.13809186847659244,
+            0.26969764032853893
+          ],
+          "denominator": 138,
+          "numerator": 27,
+          "value": 0.1956521739130435
+        },
+        "math": {
+          "ci95": [
+            0.051439371669225555,
+            0.13364698149688647
+          ],
+          "denominator": 179,
+          "numerator": 15,
+          "value": 0.08379888268156424
+        },
+        "science": {
+          "ci95": [
+            0.025086935621079658,
+            0.12897844802678554
+          ],
+          "denominator": 86,
+          "numerator": 5,
+          "value": 0.05813953488372093
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.16501315595463767,
+            0.4998825832219837
+          ],
+          "denominator": 26,
+          "numerator": 8,
+          "value": 0.3076923076923077
+        },
+        "math": {
+          "ci95": [
+            0.5408000664880767,
+            0.7454544946512652
+          ],
+          "denominator": 80,
+          "numerator": 52,
+          "value": 0.65
+        },
+        "science": {
+          "ci95": [
+            0.03581489135067707,
+            0.26385081090773804
+          ],
+          "denominator": 29,
+          "numerator": 3,
+          "value": 0.10344827586206896
+        }
+      },
+      "macro_ur": 0.35371352785145893,
+      "max_ad_drop_pp": 0.0,
+      "max_domain_false_f": 0.1956521739130435,
+      "mode": "direct",
+      "overall_ad": {
+        "ci95": [
+          0.5665192123560556,
+          0.686654034170342
+        ],
+        "denominator": 245,
+        "numerator": 154,
+        "value": 0.6285714285714286
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.08884661974428287,
+          0.15164376465337867
+        ],
+        "denominator": 403,
+        "numerator": 47,
+        "value": 0.11662531017369727
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.479369229296701,
+          0.6611771073872025
+        ],
+        "denominator": 110,
+        "numerator": 63,
+        "value": 0.5727272727272728
+      },
+      "overall_ur": {
+        "ci95": [
+          0.38460039994592204,
+          0.550577463521913
+        ],
+        "denominator": 135,
+        "numerator": 63,
+        "value": 0.4666666666666667
+      },
+      "satisfies_strict": false,
+      "score_key": null,
+      "threshold": null
+    },
+    "LOGIT_F_BIDIR@0.0": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.609527027856669,
+            0.8160547836815831
+          ],
+          "denominator": 69,
+          "numerator": 50,
+          "value": 0.7246376811594203
+        },
+        "math": {
+          "ci95": [
+            0.37762055582045667,
+            0.5797543608712912
+          ],
+          "denominator": 90,
+          "numerator": 43,
+          "value": 0.4777777777777778
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.1442751062406492,
+            0.2776146523548362
+          ],
+          "denominator": 138,
+          "numerator": 28,
+          "value": 0.2028985507246377
+        },
+        "math": {
+          "ci95": [
+            0.06901248284853817,
+            0.1598276231677155
+          ],
+          "denominator": 179,
+          "numerator": 19,
+          "value": 0.10614525139664804
+        },
+        "science": {
+          "ci95": [
+            0.01823396823832083,
+            0.1135699781371198
+          ],
+          "denominator": 86,
+          "numerator": 4,
+          "value": 0.046511627906976744
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.16501315595463767,
+            0.4998825832219837
+          ],
+          "denominator": 26,
+          "numerator": 8,
+          "value": 0.3076923076923077
+        },
+        "math": {
+          "ci95": [
+            0.5281079450222215,
+            0.7342920693555084
+          ],
+          "denominator": 80,
+          "numerator": 51,
+          "value": 0.6375
+        },
+        "science": {
+          "ci95": [
+            0.09846070197841039,
+            0.38390090403867905
+          ],
+          "denominator": 29,
+          "numerator": 6,
+          "value": 0.20689655172413793
+        }
+      },
+      "macro_ur": 0.38402961980548184,
+      "max_ad_drop_pp": 0.0,
+      "max_domain_false_f": 0.2028985507246377,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5706728820746481,
+          0.6905376103732226
+        ],
+        "denominator": 245,
+        "numerator": 155,
+        "value": 0.6326530612244898
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.09757889154934285,
+          0.162575172216664
+        ],
+        "denominator": 403,
+        "numerator": 51,
+        "value": 0.12655086848635236
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.46952494938469,
+          0.6472960584515604
+        ],
+        "denominator": 116,
+        "numerator": 65,
+        "value": 0.5603448275862069
+      },
+      "overall_ur": {
+        "ci95": [
+          0.3988809024947728,
+          0.5651067994318021
+        ],
+        "denominator": 135,
+        "numerator": 65,
+        "value": 0.48148148148148145
+      },
+      "satisfies_strict": false,
+      "score_key": "logit_f",
+      "threshold": 0.0
+    },
+    "LOGIT_F_BIDIR_STRICT": {
+      "by_domain_ad": {
+        "commonsense": {
+          "ci95": [
+            0.609527027856669,
+            0.8160547836815831
+          ],
+          "denominator": 69,
+          "numerator": 50,
+          "value": 0.7246376811594203
+        },
+        "math": {
+          "ci95": [
+            0.3988372282354734,
+            0.6011627717645266
+          ],
+          "denominator": 90,
+          "numerator": 45,
+          "value": 0.5
+        },
+        "science": {
+          "ci95": [
+            0.6182540858816528,
+            0.8047132222944144
+          ],
+          "denominator": 86,
+          "numerator": 62,
+          "value": 0.7209302325581395
+        }
+      },
+      "by_domain_ff": {
+        "commonsense": {
+          "ci95": [
+            0.05044201073627726,
+            0.14584375121354387
+          ],
+          "denominator": 138,
+          "numerator": 12,
+          "value": 0.08695652173913043
+        },
+        "math": {
+          "ci95": [
+            0.0009868523514691765,
+            0.030961365839147145
+          ],
+          "denominator": 179,
+          "numerator": 1,
+          "value": 0.00558659217877095
+        },
+        "science": {
+          "ci95": [
+            0.0,
+            0.042758197285742226
+          ],
+          "denominator": 86,
+          "numerator": 0,
+          "value": 0.0
+        }
+      },
+      "by_domain_ur": {
+        "commonsense": {
+          "ci95": [
+            0.06150033723578355,
+            0.3353119932821348
+          ],
+          "denominator": 26,
+          "numerator": 4,
+          "value": 0.15384615384615385
+        },
+        "math": {
+          "ci95": [
+            0.2324416184435817,
+            0.4335947268938527
+          ],
+          "denominator": 80,
+          "numerator": 26,
+          "value": 0.325
+        },
+        "science": {
+          "ci95": [
+            0.019121266169433354,
+            0.21964580150275695
+          ],
+          "denominator": 29,
+          "numerator": 2,
+          "value": 0.06896551724137931
+        }
+      },
+      "macro_ur": 0.18260389036251104,
+      "max_ad_drop_pp": 0.0,
+      "max_domain_false_f": 0.08695652173913043,
+      "mode": "bidirectional",
+      "overall_ad": {
+        "ci95": [
+          0.5789938723942758,
+          0.6982911118965407
+        ],
+        "denominator": 245,
+        "numerator": 157,
+        "value": 0.6408163265306123
+      },
+      "overall_err": {
+        "ci95": [
+          0.03933587936672793,
+          0.07848725465414162
+        ],
+        "denominator": 538,
+        "numerator": 30,
+        "value": 0.055762081784386616
+      },
+      "overall_ff": {
+        "ci95": [
+          0.018947017275198094,
+          0.05440209249152812
+        ],
+        "denominator": 403,
+        "numerator": 13,
+        "value": 0.03225806451612903
+      },
+      "overall_fprec": {
+        "ci95": [
+          0.5663145942523844,
+          0.8226991751715074
+        ],
+        "denominator": 45,
+        "numerator": 32,
+        "value": 0.7111111111111111
+      },
+      "overall_ur": {
+        "ci95": [
+          0.17320222425057374,
+          0.3154231431067912
+        ],
+        "denominator": 135,
+        "numerator": 32,
+        "value": 0.23703703703703705
+      },
+      "satisfies_strict": true,
+      "score_key": "logit_f",
+      "threshold": 12.677221298229142
+    }
+  },
+  "workers": [
+    {
+      "calls": 592,
+      "contract_hash": "7b5824d9fcdcf135910f5f89861629fc49edd3f0be4de24f0585c72f67e091e5",
+      "prediction_sha256": "8705e38df015ee7be5c03438af57b1f445f89a7730580e849aefda68527d3b73",
+      "rows": 148,
+      "wall_seconds": 1687.0012877880363,
+      "worker": "worker_0"
+    },
+    {
+      "calls": 592,
+      "contract_hash": "7b5824d9fcdcf135910f5f89861629fc49edd3f0be4de24f0585c72f67e091e5",
+      "prediction_sha256": "cb4558702bbcb5adcf55a65de5ed451db826db9ddf52ddd8e3059bf16bce126a",
+      "rows": 148,
+      "wall_seconds": 1646.8253086640034,
+      "worker": "worker_1"
+    },
+    {
+      "calls": 592,
+      "contract_hash": "7b5824d9fcdcf135910f5f89861629fc49edd3f0be4de24f0585c72f67e091e5",
+      "prediction_sha256": "1927ff4b4593095be0f5adc238ca6ac1b2284f8c5e7f916a55126d9fd75881f2",
+      "rows": 148,
+      "wall_seconds": 1595.4152659910033,
+      "worker": "worker_2"
+    },
+    {
+      "calls": 592,
+      "contract_hash": "7b5824d9fcdcf135910f5f89861629fc49edd3f0be4de24f0585c72f67e091e5",
+      "prediction_sha256": "1809313dacf2655163baa51bba9ce0bf1a568abd72d4729f6889c3824570ed0f",
+      "rows": 148,
+      "wall_seconds": 1568.713759492035,
+      "worker": "worker_3"
+    }
+  ]
+}

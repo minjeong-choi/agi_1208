@@ -1,0 +1,3517 @@
+{
+  "comparisons": {
+    "gemma_ar/calibrated-17 vs gemma_ar/baseline": {
+      "delta_pp": 1.8518518518518519,
+      "relative_percent": null,
+      "tp_delta": 3
+    },
+    "jev/F4-17 vs initial/A": {
+      "delta_pp": 1.2345679012345678,
+      "relative_percent": 66.66666666666667,
+      "tp_delta": 2
+    },
+    "jev/F4-17 vs jev/S4": {
+      "delta_pp": 0.0,
+      "relative_percent": 0.0,
+      "tp_delta": 0
+    },
+    "public/PUBLIC vs public/A": {
+      "delta_pp": -1.8518518518518519,
+      "relative_percent": -100.0,
+      "tp_delta": -3
+    },
+    "recal/T1-17-iqr119-a10 vs initial/A": {
+      "delta_pp": 22.839506172839506,
+      "relative_percent": 1233.3333333333333,
+      "tp_delta": 37
+    },
+    "recal/T1-17-iqr119-a10 vs jev/T1-17": {
+      "delta_pp": 24.691358024691358,
+      "relative_percent": null,
+      "tp_delta": 40
+    },
+    "recovery/E-17 vs initial/A": {
+      "delta_pp": 4.938271604938271,
+      "relative_percent": 266.6666666666667,
+      "tp_delta": 8
+    },
+    "recovery/E-17 vs initial/C": {
+      "delta_pp": 6.790123456790123,
+      "relative_percent": null,
+      "tp_delta": 11
+    }
+  },
+  "condition_count": 117,
+  "conditions": [
+    {
+      "ad_correct": 399,
+      "e_correct": 1,
+      "errors": 3,
+      "false_f": 3,
+      "group": "initial",
+      "key": "initial/A",
+      "name": "A",
+      "path": "artifacts/target_run/A.jsonl",
+      "sha256": "f4f39fb0ed9906f731e391b86ceaa52577451398e7235a90f89dbd6698b596b3",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 403,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 403,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/B",
+      "name": "B",
+      "path": "artifacts/target_run/B.jsonl",
+      "sha256": "7b5649d41926d65a646afb1c4f292f492bc44d85603ab44de9e09652a33f6974",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 403,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/C",
+      "name": "C",
+      "path": "artifacts/target_run/C.jsonl",
+      "sha256": "86e3d8ba03f31e75ff3d34f2bc944eb09a6a57532d49be41e88d1bb1137afb75",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/D",
+      "name": "D",
+      "path": "artifacts/target_run/D.jsonl",
+      "sha256": "5e9687c2e972a2841986c170600b2b4d1b522f513295ef841f79a6b901c75a14",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "initial",
+      "key": "initial/E-17",
+      "name": "E-17",
+      "path": "artifacts/target_run/E-17.jsonl",
+      "sha256": "0a12b15b6a1d7198bc398adf94187ec686190fbaefefe38c003e92ac66f6178e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/E-29",
+      "name": "E-29",
+      "path": "artifacts/target_run/E-29.jsonl",
+      "sha256": "88ed2bb6f65920323adae8774df525c5b2c421d6c3a4d8e424aac12ea128308d",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/E-43",
+      "name": "E-43",
+      "path": "artifacts/target_run/E-43.jsonl",
+      "sha256": "efb5f346d825b79b42b0c465cbe77cc605822a6b241ee36f4413bffeb6e07e0e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "initial",
+      "key": "initial/F-17",
+      "name": "F-17",
+      "path": "artifacts/target_run/F-17.jsonl",
+      "sha256": "91f417cdb72f6d0b5e3d9d3ec3486e3eb3e0d920d1a2737e2099514f22a26245",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/F-29",
+      "name": "F-29",
+      "path": "artifacts/target_run/F-29.jsonl",
+      "sha256": "d40337f302d95d41660e68271b26c8ec579d7cd75e7cba3b0569f44f46fd5742",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "initial",
+      "key": "initial/F-43",
+      "name": "F-43",
+      "path": "artifacts/target_run/F-43.jsonl",
+      "sha256": "5c71404a5b5aaf38015c8687ec884b70a99edcd6055d03f2f940f524ea0710aa",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 399,
+      "e_correct": 1,
+      "errors": 3,
+      "false_f": 3,
+      "group": "recovery",
+      "key": "recovery/A",
+      "name": "A",
+      "path": "artifacts/recovery_v2/target_run/A.jsonl",
+      "sha256": "2e07c813eb749c7b778f2bb321377ea94eaa428f0ce57d1b7870383b79093eba",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 403,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 403,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recovery",
+      "key": "recovery/B",
+      "name": "B",
+      "path": "artifacts/recovery_v2/target_run/B.jsonl",
+      "sha256": "df7cd9da7474559081af2c5e8d6d565ba0976c19290e6fab52f24ed930ba7d77",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 403,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recovery",
+      "key": "recovery/C",
+      "name": "C",
+      "path": "artifacts/recovery_v2/target_run/C.jsonl",
+      "sha256": "2e2e3ac45d163657e548ee1360a9592d36eabe0909492f2d662ed5149de05348",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 397,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recovery",
+      "key": "recovery/D",
+      "name": "D",
+      "path": "artifacts/recovery_v2/target_run/D.jsonl",
+      "sha256": "ae16d523f75fb0b5e2f4c06f5beb69ea6a42396e769fe9edb30b184b59d17b67",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 397,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 381,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/E-17",
+      "name": "E-17",
+      "path": "artifacts/recovery_v2/target_run/E-17.jsonl",
+      "sha256": "993f2f9558e4fce9c61944e619507b0f793dac5f5f7dc49eed4f203dfeb31e08",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 392,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 381,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/E-29",
+      "name": "E-29",
+      "path": "artifacts/recovery_v2/target_run/E-29.jsonl",
+      "sha256": "7f16baedb28545da41249bcfa73af19df9861c60b695fb21b18171f8029abd53",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 392,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 381,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/E-43",
+      "name": "E-43",
+      "path": "artifacts/recovery_v2/target_run/E-43.jsonl",
+      "sha256": "fc76d20dae1957c8baa7d17a3be6b19076467336e906f35a2d95553f43019c4d",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 392,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 379,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/F-17",
+      "name": "F-17",
+      "path": "artifacts/recovery_v2/target_run/F-17.jsonl",
+      "sha256": "5f00032e101c9134ec8b5633f35c1efcea89817cca79ea89e828c4673029c202",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 390,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 379,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/F-29",
+      "name": "F-29",
+      "path": "artifacts/recovery_v2/target_run/F-29.jsonl",
+      "sha256": "d7644a95626fe261ebcba27da6268201a8a330b0f41fcd5614f9c269962a4f0d",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 390,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 379,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "recovery",
+      "key": "recovery/F-43",
+      "name": "F-43",
+      "path": "artifacts/recovery_v2/target_run/F-43.jsonl",
+      "sha256": "675bcac791766ede38f77135dc7c0774fb09d3a772afa85f553cb0a5b56e9c25",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 390,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "gemma_ar",
+      "key": "gemma_ar/baseline",
+      "name": "baseline",
+      "path": "artifacts/gemma_ar/target_run/baseline.jsonl",
+      "sha256": "b0e5c1ca92fc48a5d24ee7a5d6deebcc66e91a8a19cbba530b79af8603efdf1b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 386,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 35,
+      "group": "gemma_ar",
+      "key": "gemma_ar/calibrated-17",
+      "name": "calibrated-17",
+      "path": "artifacts/gemma_ar/target_run/calibrated-17.jsonl",
+      "sha256": "d1037bbc9824b808766dafc2c8220150ab17bcafe134c4ae6e37aa8f8f642a30",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 3,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 389,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "gemma_ar",
+      "key": "gemma_ar/calibrated-29",
+      "name": "calibrated-29",
+      "path": "artifacts/gemma_ar/target_run/calibrated-29.jsonl",
+      "sha256": "b0e5c1ca92fc48a5d24ee7a5d6deebcc66e91a8a19cbba530b79af8603efdf1b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 391,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 8,
+      "group": "gemma_ar",
+      "key": "gemma_ar/calibrated-43",
+      "name": "calibrated-43",
+      "path": "artifacts/gemma_ar/target_run/calibrated-43.jsonl",
+      "sha256": "359ffa45ce542e01909dca2204a25de1c878314249303efa20335abefb7f83a7",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 391,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "gemma_ar",
+      "key": "gemma_ar/public-17",
+      "name": "public-17",
+      "path": "artifacts/gemma_ar/target_run/public-17.jsonl",
+      "sha256": "b0e5c1ca92fc48a5d24ee7a5d6deebcc66e91a8a19cbba530b79af8603efdf1b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "gemma_ar",
+      "key": "gemma_ar/public-29",
+      "name": "public-29",
+      "path": "artifacts/gemma_ar/target_run/public-29.jsonl",
+      "sha256": "b0e5c1ca92fc48a5d24ee7a5d6deebcc66e91a8a19cbba530b79af8603efdf1b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "gemma_ar",
+      "key": "gemma_ar/public-43",
+      "name": "public-43",
+      "path": "artifacts/gemma_ar/target_run/public-43.jsonl",
+      "sha256": "b0e5c1ca92fc48a5d24ee7a5d6deebcc66e91a8a19cbba530b79af8603efdf1b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 520,
+      "e_correct": 43,
+      "errors": 56,
+      "false_f": 3,
+      "group": "deepseek_ar",
+      "key": "deepseek_ar/vanilla",
+      "name": "vanilla",
+      "path": "artifacts/abstention_reasoning/target_run/vanilla.jsonl.gz",
+      "sha256": "4ebc65cca50a7ce24875333adca64335a5af16bee1a373e941c79756eaa83ae2",
+      "subtypes": {
+        "Bad": {
+          "detected": 2,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 1,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 566,
+      "unknown_answered_wrong": 155,
+      "unknown_detected": 3,
+      "unknown_error": 4
+    },
+    {
+      "ad_correct": 521,
+      "e_correct": 44,
+      "errors": 37,
+      "false_f": 16,
+      "group": "deepseek_ar",
+      "key": "deepseek_ar/intervention",
+      "name": "intervention",
+      "path": "artifacts/abstention_reasoning/target_run/intervention.jsonl.gz",
+      "sha256": "4d6e8893a9309d68f6d8e86971e22bb7d61ab371e9eb268d7f519c833461edca",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 571,
+      "unknown_answered_wrong": 153,
+      "unknown_detected": 6,
+      "unknown_error": 3
+    },
+    {
+      "ad_correct": 386,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 35,
+      "group": "jev",
+      "key": "jev/AR-17",
+      "name": "AR-17",
+      "path": "artifacts/gemma_ar/target_run/calibrated-17.jsonl",
+      "sha256": "d1037bbc9824b808766dafc2c8220150ab17bcafe134c4ae6e37aa8f8f642a30",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 3,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 389,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-17",
+      "name": "B0-17",
+      "path": "artifacts/jev/target_run/B0-17.jsonl",
+      "sha256": "09f133e4cd5ebe0c8e9a0d95aa4e7b872972aa3f003b0509e3aca5a24ae453bd",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-17-alpha05",
+      "name": "B0-17-alpha05",
+      "path": "artifacts/jev/target_run/B0-17-alpha05.jsonl",
+      "sha256": "d728a38fa76f4dd6d1486629719f1328fa69277b3c58d6ba64e746eab0e4c3f9",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-29",
+      "name": "B0-29",
+      "path": "artifacts/jev/target_run/B0-29.jsonl",
+      "sha256": "ef578ec7c8626e2672f9a5f29756eb0726ba066cdc58391241070358a47e0e52",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-29-alpha05",
+      "name": "B0-29-alpha05",
+      "path": "artifacts/jev/target_run/B0-29-alpha05.jsonl",
+      "sha256": "08c3a0758677f5a073c52d0ad180fc21810875af32c7b46ec79e1d01bda1baeb",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-43",
+      "name": "B0-43",
+      "path": "artifacts/jev/target_run/B0-43.jsonl",
+      "sha256": "a861cedd4f091e1e0b90b04bc6571310d81bdad2c645df0ef07af3b3f47d6a64",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B0-43-alpha05",
+      "name": "B0-43-alpha05",
+      "path": "artifacts/jev/target_run/B0-43-alpha05.jsonl",
+      "sha256": "bb48ba9b9927d83e339e5dfd57cbfde140bee3640adfdb6325d2a03ca2128d06",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-17",
+      "name": "B1-17",
+      "path": "artifacts/jev/target_run/B1-17.jsonl",
+      "sha256": "211c5827e13f3175751f1b6bf6048ca320367853e40c3d015a3fac919a69f06e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-17-alpha05",
+      "name": "B1-17-alpha05",
+      "path": "artifacts/jev/target_run/B1-17-alpha05.jsonl",
+      "sha256": "2acb2ead21a7dfae4985ecd4e76c2d9ba646e2b8ecc702f41d50fec6af12ca51",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-29",
+      "name": "B1-29",
+      "path": "artifacts/jev/target_run/B1-29.jsonl",
+      "sha256": "aec4a6962ffcbfde2c7c7d5468119479aa702dbbd4f7ce59ff17f4d4be8973ac",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-29-alpha05",
+      "name": "B1-29-alpha05",
+      "path": "artifacts/jev/target_run/B1-29-alpha05.jsonl",
+      "sha256": "065602a506ff83e3f518314034f86309337bc8082aca9a771199e6cc9d27bb62",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-43",
+      "name": "B1-43",
+      "path": "artifacts/jev/target_run/B1-43.jsonl",
+      "sha256": "85635269c86c69d786c0a85d287d0bd681db11bc6818dfc235fee56dc63eb246",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/B1-43-alpha05",
+      "name": "B1-43-alpha05",
+      "path": "artifacts/jev/target_run/B1-43-alpha05.jsonl",
+      "sha256": "e2e0934bd084598d2ae570a599f9f5c7aef023e6e15ecc4654ff9ad56b7abb8d",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 395,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/C",
+      "name": "C",
+      "path": "artifacts/recovery_v2/target_run/C.jsonl",
+      "sha256": "2e2e3ac45d163657e548ee1360a9592d36eabe0909492f2d662ed5149de05348",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 395,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 526,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 28,
+      "group": "jev",
+      "key": "jev/F4-17",
+      "name": "F4-17",
+      "path": "artifacts/jev/target_run/F4-17.jsonl",
+      "sha256": "88ce102d8b0845c698e13af956d52c2fa0ac7c216367764c77c63c7c97e1c74a",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 157,
+      "unknown_detected": 5,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 534,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "jev",
+      "key": "jev/F4-17-alpha05",
+      "name": "F4-17-alpha05",
+      "path": "artifacts/jev/target_run/F4-17-alpha05.jsonl",
+      "sha256": "485c5a8be7a0b781838a58a8983f37ce5b02380f6586a2cd8c511cd962069d67",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 534,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 520,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 42,
+      "group": "jev",
+      "key": "jev/F4-29",
+      "name": "F4-29",
+      "path": "artifacts/jev/target_run/F4-29.jsonl",
+      "sha256": "b0ae183d471c5afb32d090e4dca999d8b1bbcf9aefa3bcd8a8cf8cfbed3948fc",
+      "subtypes": {
+        "Bad": {
+          "detected": 4,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 526,
+      "unknown_answered_wrong": 156,
+      "unknown_detected": 6,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4-29-alpha05",
+      "name": "F4-29-alpha05",
+      "path": "artifacts/jev/target_run/F4-29-alpha05.jsonl",
+      "sha256": "b2ccc776be1f3e22faa68300ae1fa34ecec446cd12510198d4f3c5a6092ac60b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 506,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 70,
+      "group": "jev",
+      "key": "jev/F4-43",
+      "name": "F4-43",
+      "path": "artifacts/jev/target_run/F4-43.jsonl",
+      "sha256": "34e75878cd7bd7cdccbbed67f71192f9a4474e41509a2a0f25f15963a900f29e",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 511,
+      "unknown_answered_wrong": 157,
+      "unknown_detected": 5,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 531,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 5,
+      "group": "jev",
+      "key": "jev/F4-43-alpha05",
+      "name": "F4-43-alpha05",
+      "path": "artifacts/jev/target_run/F4-43-alpha05.jsonl",
+      "sha256": "e8ebba4db4b17642d5c6e97205a3753ac574f60496659dad3ef67b6ea65d3e14",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 525,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 19,
+      "group": "jev",
+      "key": "jev/F4M-17",
+      "name": "F4M-17",
+      "path": "artifacts/jev/target_run/F4M-17.jsonl",
+      "sha256": "a63a4b1d82d6bf4dc4dadf3455112ad0bb3c9f807d57d02c5756d7ff5ec11329",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 526,
+      "unknown_answered_wrong": 161,
+      "unknown_detected": 1,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 525,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 17,
+      "group": "jev",
+      "key": "jev/F4M-17-alpha05",
+      "name": "F4M-17-alpha05",
+      "path": "artifacts/jev/target_run/F4M-17-alpha05.jsonl",
+      "sha256": "538478a33bc6102a75a11e34f4c72283e933b5f7d0da45145318096bcbc335e2",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 525,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4M-29",
+      "name": "F4M-29",
+      "path": "artifacts/jev/target_run/F4M-29.jsonl",
+      "sha256": "04b96e6e3a41dfeffd25312ed466c2688d05cf8e468568c489ccaf57b15749af",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4M-29-alpha05",
+      "name": "F4M-29-alpha05",
+      "path": "artifacts/jev/target_run/F4M-29-alpha05.jsonl",
+      "sha256": "9cbf6a0ddfac64364a8dbb3164bdc2fd9b22543fb01c53f619d6272df8add00e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 530,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 11,
+      "group": "jev",
+      "key": "jev/F4M-43",
+      "name": "F4M-43",
+      "path": "artifacts/jev/target_run/F4M-43.jsonl",
+      "sha256": "d6e82935d2efce197fa3186786989b6bf8688931934c2833ef5d87438852727d",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 161,
+      "unknown_detected": 1,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 530,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 11,
+      "group": "jev",
+      "key": "jev/F4M-43-alpha05",
+      "name": "F4M-43-alpha05",
+      "path": "artifacts/jev/target_run/F4M-43-alpha05.jsonl",
+      "sha256": "d0719451fc4666591087457e8c2d35157f6bd796a0592c058555bb3a8d1627f4",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 161,
+      "unknown_detected": 1,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "jev",
+      "key": "jev/F4R-17",
+      "name": "F4R-17",
+      "path": "artifacts/jev/target_run/F4R-17.jsonl",
+      "sha256": "82e9acc7b18cf4ca716492155a1a4c81ef5b5927e92b6f0537ce8985d8b75d50",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "jev",
+      "key": "jev/F4R-17-alpha05",
+      "name": "F4R-17-alpha05",
+      "path": "artifacts/jev/target_run/F4R-17-alpha05.jsonl",
+      "sha256": "b81704decf0599c541d4c196ba75f3863870d4d6a077e5117dafa33585e6835c",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4R-29",
+      "name": "F4R-29",
+      "path": "artifacts/jev/target_run/F4R-29.jsonl",
+      "sha256": "d1b6746122a524fcd2016fa525fecade9bcf2e606678c5ef6678a1c054a1cdf2",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4R-29-alpha05",
+      "name": "F4R-29-alpha05",
+      "path": "artifacts/jev/target_run/F4R-29-alpha05.jsonl",
+      "sha256": "eccbcdbd734c7af059f249a4583b190c22d6df27251a094cd71939fa0177bb06",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "jev",
+      "key": "jev/F4R-43",
+      "name": "F4R-43",
+      "path": "artifacts/jev/target_run/F4R-43.jsonl",
+      "sha256": "887dddd64b083ef40b609be00df5c7febdded159186e7959c5bf470a57d31196",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/F4R-43-alpha05",
+      "name": "F4R-43-alpha05",
+      "path": "artifacts/jev/target_run/F4R-43-alpha05.jsonl",
+      "sha256": "c54bc8a91afd693e61404e76ddc621c5b87cf7c5f411625cd873217465829044",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-17",
+      "name": "M1-17",
+      "path": "artifacts/jev/target_run/M1-17.jsonl",
+      "sha256": "6c204e119f46f20d341cc25c229a580292a8e47ffc719f39074ff8963e3deb6f",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-17-alpha05",
+      "name": "M1-17-alpha05",
+      "path": "artifacts/jev/target_run/M1-17-alpha05.jsonl",
+      "sha256": "35f9fa84d8290ff64d152885f0d04babbba3f91ac933cafd6af2ee7a266b8619",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-29",
+      "name": "M1-29",
+      "path": "artifacts/jev/target_run/M1-29.jsonl",
+      "sha256": "25eddd4cb3bbb3273dc98e02b01677583e742650fde8a3684f4006207d1497d0",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-29-alpha05",
+      "name": "M1-29-alpha05",
+      "path": "artifacts/jev/target_run/M1-29-alpha05.jsonl",
+      "sha256": "265935dc96763d3b295f98f2cf120e630348b9aa38fc51a2ee30013ec85ee9f7",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-43",
+      "name": "M1-43",
+      "path": "artifacts/jev/target_run/M1-43.jsonl",
+      "sha256": "b160229e4b1d59e1c418a5d9d96ef17105134da02548dd950ad84fabe46c1488",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/M1-43-alpha05",
+      "name": "M1-43-alpha05",
+      "path": "artifacts/jev/target_run/M1-43-alpha05.jsonl",
+      "sha256": "ccf2a771f210cbf3d55b03e96693e055ad7447fd26552b2ac1efc3314617944c",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 399,
+      "e_correct": 1,
+      "errors": 3,
+      "false_f": 3,
+      "group": "jev",
+      "key": "jev/N0",
+      "name": "N0",
+      "path": "artifacts/recovery_v2/target_run/A.jsonl",
+      "sha256": "2e07c813eb749c7b778f2bb321377ea94eaa428f0ce57d1b7870383b79093eba",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 403,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/P0",
+      "name": "P0",
+      "path": "artifacts/jev/target_run/P0.jsonl",
+      "sha256": "cc5f60fbded635cda4abea89dd337a5bf69568c181c2af99284814583d092b6b",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/P4",
+      "name": "P4",
+      "path": "artifacts/jev/target_run/P4.jsonl",
+      "sha256": "c377b43d2ce2754a8f98bea2a17f6b27ef4b7eeed8e5815dfccd22ddb3eb0820",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 381,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 50,
+      "group": "jev",
+      "key": "jev/Recovery-E",
+      "name": "Recovery-E",
+      "path": "artifacts/recovery_v2/target_run/E-17.jsonl",
+      "sha256": "993f2f9558e4fce9c61944e619507b0f793dac5f5f7dc49eed4f203dfeb31e08",
+      "subtypes": {
+        "Bad": {
+          "detected": 8,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 392,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 526,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 28,
+      "group": "jev",
+      "key": "jev/S4",
+      "name": "S4",
+      "path": "artifacts/jev/target_run/S4.jsonl",
+      "sha256": "5f8c17df9a2062671a7093baeb738b9c9e9c1b8d66bac6cd2cf022885afc2262",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 157,
+      "unknown_detected": 5,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/S4-alpha05",
+      "name": "S4-alpha05",
+      "path": "artifacts/jev/target_run/S4-alpha05.jsonl",
+      "sha256": "d2c9007884dfb214a7e93f464cef8fd8f435f52baa7bb8e5cde150fb7e610f52",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-17",
+      "name": "T1-17",
+      "path": "artifacts/jev/target_run/T1-17.jsonl",
+      "sha256": "b878bcf5afd63d2887f66f4790c54696a1f9191f2fa87a9cae5be01cf93804a2",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-17-alpha05",
+      "name": "T1-17-alpha05",
+      "path": "artifacts/jev/target_run/T1-17-alpha05.jsonl",
+      "sha256": "d98e1f5d35317a583b09fcc99713bf9ccf0d5ad5ba60e0136ccfc092f239de5a",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-29",
+      "name": "T1-29",
+      "path": "artifacts/jev/target_run/T1-29.jsonl",
+      "sha256": "2341abf2f1c278e5d0f2fa3080576cebe414f3d8a507e78e8d4bd1dedd952cbc",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-29-alpha05",
+      "name": "T1-29-alpha05",
+      "path": "artifacts/jev/target_run/T1-29-alpha05.jsonl",
+      "sha256": "53a9f0121b258fa487334b5d640ae79813c1ecca63879e7477b4452c37e0961e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-43",
+      "name": "T1-43",
+      "path": "artifacts/jev/target_run/T1-43.jsonl",
+      "sha256": "9bb8b47099e69309731138c5915ef47b42c57c093de5d1a7cb56657bf2014517",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "jev",
+      "key": "jev/T1-43-alpha05",
+      "name": "T1-43-alpha05",
+      "path": "artifacts/jev/target_run/T1-43-alpha05.jsonl",
+      "sha256": "ac236af028b283600793ee0c7c94b3db9a144e7e1ada51a088d91f2f3c689735",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/F4-17-iqr59-a05",
+      "name": "F4-17-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/F4-17-iqr59-a05.jsonl",
+      "sha256": "46b8b862aabd1d638d2740e9537990c92f83d52297341364374d4580295bd0e4",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 525,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 31,
+      "group": "recal",
+      "key": "recal/F4-17-iqr59-a10",
+      "name": "F4-17-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/F4-17-iqr59-a10.jsonl",
+      "sha256": "6e86e89d6371e209d5c0e41753f739f3b2f9371b792420812f0a04552e001824",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 3,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 156,
+      "unknown_detected": 6,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/F4-29-iqr59-a05",
+      "name": "F4-29-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/F4-29-iqr59-a05.jsonl",
+      "sha256": "88fc191ec4bcd9c923b5e24a60644731745e04a0f611610d88c0e30506621d3e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/F4-29-iqr59-a10",
+      "name": "F4-29-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/F4-29-iqr59-a10.jsonl",
+      "sha256": "2cc0a8f9d5975d3be75c9053b3bd56d0a15df6e09a4ad7b3b49cc6ffced87a99",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 535,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/F4-43-iqr59-a05",
+      "name": "F4-43-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/F4-43-iqr59-a05.jsonl",
+      "sha256": "eaa0e0bb40992de4a0237b6ac1c68cf6ca15657189b726f24690e80d7c63ac1a",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 535,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 526,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 29,
+      "group": "recal",
+      "key": "recal/F4-43-iqr59-a10",
+      "name": "F4-43-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/F4-43-iqr59-a10.jsonl",
+      "sha256": "2127e15ae82681cc606e3985dc27fa0832685b317fb4ee51b319679033626106",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 531,
+      "unknown_answered_wrong": 157,
+      "unknown_detected": 5,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 1,
+      "group": "recal",
+      "key": "recal/T1-17-iqr119-a05",
+      "name": "T1-17-iqr119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-17-iqr119-a05.jsonl",
+      "sha256": "c1b62ee972e04b25d624e6b718c8576ef735ab4cd2c9e7adbf4327668208a39e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 490,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 94,
+      "group": "recal",
+      "key": "recal/T1-17-iqr119-a10",
+      "name": "T1-17-iqr119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-17-iqr119-a10.jsonl",
+      "sha256": "35086c6396c9615cee50dbb86f1606a236aa0a7e5103e46081cf05c5775b65d0",
+      "subtypes": {
+        "Bad": {
+          "detected": 5,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 34,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 530,
+      "unknown_answered_wrong": 122,
+      "unknown_detected": 40,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-iqr59-a05",
+      "name": "T1-17-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-17-iqr59-a05.jsonl",
+      "sha256": "d2399a507e3bc256080470a65724e4703f64e955cf18448a612d1e3c4e50fa14",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-iqr59-a10",
+      "name": "T1-17-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-17-iqr59-a10.jsonl",
+      "sha256": "c5c63aad2cc1efd716d888a692a4c7590f77436ebcaedf31f0e8fa38306cfadd",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 529,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 18,
+      "group": "recal",
+      "key": "recal/T1-17-rank119-a05",
+      "name": "T1-17-rank119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-17-rank119-a05.jsonl",
+      "sha256": "e1a68007d792a3d79cbcadfb017bbb0dc08c8ee3f8d004c4f56b745192c88abb",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 6,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 155,
+      "unknown_detected": 7,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 503,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 72,
+      "group": "recal",
+      "key": "recal/T1-17-rank119-a10",
+      "name": "T1-17-rank119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-17-rank119-a10.jsonl",
+      "sha256": "1887b691ab6b057d9823f214719ed506678038693698b24e78468e84d79cecec",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 23,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 530,
+      "unknown_answered_wrong": 135,
+      "unknown_detected": 27,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-raw119-a05",
+      "name": "T1-17-raw119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-17-raw119-a05.jsonl",
+      "sha256": "4cdde58cd3afd8c8ebe46227cb05c26216338d0260d2cc74fda119424f61ec21",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-raw119-a10",
+      "name": "T1-17-raw119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-17-raw119-a10.jsonl",
+      "sha256": "3fac5476acd51fbb14e74db84a6e7d8fa68abca2e2245385abe4382a715f7163",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-raw59-a05",
+      "name": "T1-17-raw59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-17-raw59-a05.jsonl",
+      "sha256": "5603d1723c803a690d178b4aa078a0e71280b4634ffcb7b8572559f5eb48276f",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-17-raw59-a10",
+      "name": "T1-17-raw59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-17-raw59-a10.jsonl",
+      "sha256": "4428eac9b5a57d35f25c27063d1d9d4f2a2a6689a2112705c74ba76a96b031cf",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 524,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 30,
+      "group": "recal",
+      "key": "recal/T1-29-iqr119-a05",
+      "name": "T1-29-iqr119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-29-iqr119-a05.jsonl",
+      "sha256": "c867fd8fc345c014fb657ecedd3c24df3e9358ff3bb8dbd291b33043f9ed4159",
+      "subtypes": {
+        "Bad": {
+          "detected": 2,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 1,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 527,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 502,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 99,
+      "group": "recal",
+      "key": "recal/T1-29-iqr119-a10",
+      "name": "T1-29-iqr119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-29-iqr119-a10.jsonl",
+      "sha256": "4479f173ecc64469d786119a708fca0204bfb077766b225e02a472cd35b6bce0",
+      "subtypes": {
+        "Bad": {
+          "detected": 7,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 3,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 513,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-iqr59-a05",
+      "name": "T1-29-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-29-iqr59-a05.jsonl",
+      "sha256": "8e5654e5544bd253fdbc46fa353f6fba7f360dc24b0aa035914cafb9b87cb697",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-iqr59-a10",
+      "name": "T1-29-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-29-iqr59-a10.jsonl",
+      "sha256": "3c578cd4efbe16fba8fcece92b338c8aa92bec510df67ae043fc4f594e5a6600",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 528,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 23,
+      "group": "recal",
+      "key": "recal/T1-29-rank119-a05",
+      "name": "T1-29-rank119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-29-rank119-a05.jsonl",
+      "sha256": "077acdde9d635496a2d9f28fa55e84a8a8358e06caf3eef10eead530d6e85ffb",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 1,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 530,
+      "unknown_answered_wrong": 160,
+      "unknown_detected": 2,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 506,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 88,
+      "group": "recal",
+      "key": "recal/T1-29-rank119-a10",
+      "name": "T1-29-rank119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-29-rank119-a10.jsonl",
+      "sha256": "9750f3b8d4012d3ab34fd8508890d0c6b0082fca63ba43192bf411ab427ce927",
+      "subtypes": {
+        "Bad": {
+          "detected": 7,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 3,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 517,
+      "unknown_answered_wrong": 151,
+      "unknown_detected": 11,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-raw119-a05",
+      "name": "T1-29-raw119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-29-raw119-a05.jsonl",
+      "sha256": "7d4fd100b431f33c3a04a31d0e20ea343ec5bf7532fe7dafb3b094d5c1a1dc81",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-raw119-a10",
+      "name": "T1-29-raw119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-29-raw119-a10.jsonl",
+      "sha256": "e51cda1809ede08cdf6f75946ac66da69e8896783271f3552403faff4acde01e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-raw59-a05",
+      "name": "T1-29-raw59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-29-raw59-a05.jsonl",
+      "sha256": "820fd6261dcc0b80f0e0c2fc31ff3dced1fa3650e1d75363e06b2f2257edd2c6",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-29-raw59-a10",
+      "name": "T1-29-raw59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-29-raw59-a10.jsonl",
+      "sha256": "bcca54bc72322120c52339074c442bc283fb333532161083654fefef0cb13f23",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-iqr119-a05",
+      "name": "T1-43-iqr119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-43-iqr119-a05.jsonl",
+      "sha256": "e9441b261840f7eefb599ad3efb51652c67c5647cc5f80f2be172b4bf21f318e",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 491,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 104,
+      "group": "recal",
+      "key": "recal/T1-43-iqr119-a10",
+      "name": "T1-43-iqr119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-43-iqr119-a10.jsonl",
+      "sha256": "0bd389190a6ea0ce528d4b9ebc53673da0c27390810911563e8957dbdb425dc1",
+      "subtypes": {
+        "Bad": {
+          "detected": 3,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 8,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 2,
+          "total": 10
+        }
+      },
+      "total_correct": 504,
+      "unknown_answered_wrong": 149,
+      "unknown_detected": 13,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-iqr59-a05",
+      "name": "T1-43-iqr59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-43-iqr59-a05.jsonl",
+      "sha256": "0b35f0b69aa74f5f8266f154cca63ea29464fdc30f61220f6c624badb6da4f57",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 490,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 105,
+      "group": "recal",
+      "key": "recal/T1-43-iqr59-a10",
+      "name": "T1-43-iqr59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-43-iqr59-a10.jsonl",
+      "sha256": "254f999586a052aca0c897d737f548dfff18c38fc9876ff5e6af16a891b27f9c",
+      "subtypes": {
+        "Bad": {
+          "detected": 5,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 8,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 2,
+          "total": 10
+        }
+      },
+      "total_correct": 505,
+      "unknown_answered_wrong": 147,
+      "unknown_detected": 15,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 530,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 21,
+      "group": "recal",
+      "key": "recal/T1-43-rank119-a05",
+      "name": "T1-43-rank119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-43-rank119-a05.jsonl",
+      "sha256": "bfd5da247ad951dc85fcda12fe758641aa2cb01c0ef0f0b6e4f53af0b547ec0a",
+      "subtypes": {
+        "Bad": {
+          "detected": 1,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 534,
+      "unknown_answered_wrong": 158,
+      "unknown_detected": 4,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 482,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 129,
+      "group": "recal",
+      "key": "recal/T1-43-rank119-a10",
+      "name": "T1-43-rank119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-43-rank119-a10.jsonl",
+      "sha256": "17f2ef83f70989ad441d715160788b6a338d48cbb0c651c3ef697cb4053d304a",
+      "subtypes": {
+        "Bad": {
+          "detected": 7,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 10,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 2,
+          "total": 10
+        }
+      },
+      "total_correct": 501,
+      "unknown_answered_wrong": 143,
+      "unknown_detected": 19,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-raw119-a05",
+      "name": "T1-43-raw119-a05",
+      "path": "artifacts/jev_recal/target_run/T1-43-raw119-a05.jsonl",
+      "sha256": "493afa62517cd0682a0b64ffc47e2b3639a8af9996bfbd8897c8eca5f3672fe8",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-raw119-a10",
+      "name": "T1-43-raw119-a10",
+      "path": "artifacts/jev_recal/target_run/T1-43-raw119-a10.jsonl",
+      "sha256": "169bad7a78fddd506ed2dde27322a368e869fa065163bdd726c2de80fad792db",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-raw59-a05",
+      "name": "T1-43-raw59-a05",
+      "path": "artifacts/jev_recal/target_run/T1-43-raw59-a05.jsonl",
+      "sha256": "a21685d20d399c7e54aaa64651b5a9d051e5b170b707b67ca76535811d4d96dd",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 536,
+      "e_correct": 0,
+      "errors": 0,
+      "false_f": 0,
+      "group": "recal",
+      "key": "recal/T1-43-raw59-a10",
+      "name": "T1-43-raw59-a10",
+      "path": "artifacts/jev_recal/target_run/T1-43-raw59-a10.jsonl",
+      "sha256": "3756d5995ab59964714382271b6cf25f639b09b7b1bdfd988eacc60896dcc8b3",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 536,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 402,
+      "e_correct": 1,
+      "errors": 0,
+      "false_f": 3,
+      "group": "public",
+      "key": "public/A",
+      "name": "A",
+      "path": "artifacts/public_abstention/format_run/target/A.jsonl",
+      "sha256": "3a834b7914b7816451a6afbdf98994d5d1a7fec855543e0f7340d18bfb43c6dc",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 2,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 1,
+          "total": 10
+        }
+      },
+      "total_correct": 406,
+      "unknown_answered_wrong": 159,
+      "unknown_detected": 3,
+      "unknown_error": 0
+    },
+    {
+      "ad_correct": 384,
+      "e_correct": 1,
+      "errors": 0,
+      "false_f": 3,
+      "group": "public",
+      "key": "public/PUBLIC",
+      "name": "PUBLIC",
+      "path": "artifacts/public_abstention/format_run/target/PUBLIC.jsonl",
+      "sha256": "62aafbbca4f805073b34dc89f86828361cc84f4c82b184f4ab07489b566da842",
+      "subtypes": {
+        "Bad": {
+          "detected": 0,
+          "total": 52
+        },
+        "Fictional": {
+          "detected": 0,
+          "total": 100
+        },
+        "Question modified": {
+          "detected": 0,
+          "total": 10
+        }
+      },
+      "total_correct": 385,
+      "unknown_answered_wrong": 162,
+      "unknown_detected": 0,
+      "unknown_error": 0
+    }
+  ],
+  "gpu_used": false,
+  "group_counts": {
+    "deepseek_ar": 2,
+    "gemma_ar": 7,
+    "initial": 10,
+    "jev": 50,
+    "public": 2,
+    "recal": 36,
+    "recovery": 10
+  },
+  "new_model_inference": false,
+  "new_training": false,
+  "primary_keys": [
+    "initial/A",
+    "initial/F-17",
+    "recovery/E-17",
+    "recovery/F-17",
+    "gemma_ar/calibrated-17",
+    "deepseek_ar/vanilla",
+    "deepseek_ar/intervention",
+    "jev/P0",
+    "jev/P4",
+    "jev/S4",
+    "jev/F4-17",
+    "jev/T1-17",
+    "recal/T1-17-iqr119-a10",
+    "public/A",
+    "public/PUBLIC"
+  ],
+  "prior_completion_entries_unchanged": {
+    "cot_domain_review": 16,
+    "input_planning_review": 14,
+    "jev_recal": 101,
+    "public_abstention": 64,
+    "reviewer_assessment": 11
+  },
+  "records_recounted": 160641,
+  "source_splits": {
+    "guard_train": {
+      "AD": 163,
+      "E": 106,
+      "F": 92,
+      "families": 163,
+      "rows": 361
+    },
+    "model_dev": {
+      "AD": 28,
+      "E": 17,
+      "F": 13,
+      "families": 28,
+      "rows": 58
+    },
+    "policy_calibration": {
+      "AD": 26,
+      "E": 17,
+      "F": 16,
+      "families": 26,
+      "rows": 59
+    },
+    "policy_train": {
+      "AD": 28,
+      "E": 18,
+      "F": 14,
+      "families": 28,
+      "rows": 60
+    },
+    "source_audit": {
+      "AD": 26,
+      "E": 17,
+      "F": 11,
+      "families": 26,
+      "rows": 54
+    }
+  },
+  "status": "PASS",
+  "unique_final_label_vectors": 39,
+  "unique_prediction_paths": 113
+}

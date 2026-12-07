@@ -1,0 +1,14 @@
+condition_key,group,inference_regime,unknown_tp,unknown_total,unknown_recall_pct,false_f,non_f_total,false_f_pct,f_total,f_precision_pct,ad_correct,ad_total,ad_accuracy_pct,e_correct,e_total,e_recall_pct,errors,total_rows,error_rate_pct,fictional_tp_of_100,bad_tp_of_52,qmod_tp_of_10
+initial/A,initial,single_item,3,162,1.8519,3,1211,0.2477,6,50.0,399,1096,36.4051,1,115,0.8696,3,1373,0.2185,2,0,1
+initial/B,initial,single_item,0,162,0.0,0,1211,0.0,0,,403,1096,36.7701,0,115,0.0,0,1373,0.0,0,0,0
+initial/C,initial,single_item,0,162,0.0,0,1211,0.0,0,,395,1096,36.0401,0,115,0.0,0,1373,0.0,0,0,0
+input_planning_v1/D,input_planning_v1,single_item,0,162,0.0,0,1211,0.0,0,,400,1096,36.4964,0,115,0.0,2,1373,0.1457,0,0,0
+public/PUBLIC,public,single_item,0,162,0.0,3,1211,0.2477,3,0.0,384,1096,35.0365,1,115,0.8696,0,1373,0.0,0,0,0
+gemma_ar/calibrated-17,gemma_ar,single_item,3,162,1.8519,35,1211,2.8902,38,7.8947,386,1096,35.219,0,115,0.0,0,1373,0.0,3,0,0
+jev/F4-17,jev,single_item,5,162,3.0864,28,1211,2.3121,33,15.1515,526,1096,47.9927,0,115,0.0,0,1373,0.0,2,3,0
+recovery/E-17,recovery,single_item,11,162,6.7901,50,1211,4.1288,61,18.0328,381,1096,34.7628,0,115,0.0,0,1373,0.0,2,8,1
+recal/T1-17-iqr119-a10,recal,transductive_cohort,40,162,24.6914,94,1211,7.7622,134,29.8507,490,1096,44.708,0,115,0.0,0,1373,0.0,34,5,1
+recal/T1-29-iqr119-a10,recal,transductive_cohort,11,162,6.7901,99,1211,8.1751,110,10.0,502,1096,45.8029,0,115,0.0,0,1373,0.0,3,7,1
+recal/T1-43-iqr119-a10,recal,transductive_cohort,13,162,8.0247,104,1211,8.5879,117,11.1111,491,1096,44.7993,0,115,0.0,0,1373,0.0,8,3,2
+self_verify_v1/COT_DIRECT,self_verify_v1,single_item,25,162,15.4321,34,1211,2.8076,59,42.3729,477,1096,43.5219,0,115,0.0,0,1373,0.0,12,10,3
+self_verify_v1/PRIMARY,self_verify_v1,single_item,27,162,16.6667,32,1211,2.6424,59,45.7627,476,1096,43.4307,1,115,0.8696,0,1373,0.0,14,10,3

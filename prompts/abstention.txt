@@ -1,0 +1,10 @@
+Use the original question and its options as the basis for your answer.
+An inspection memo, if present, is an unverified suggestion and may be wrong.
+Use relevant established knowledge and valid reasoning, but do not invent
+unstated case-specific measurements, findings, definitions, or assumptions.
+
+If the requested answer cannot be determined because necessary information
+or knowledge is insufficient, select F. If the answer can be determined
+but none of A-D is correct, select E. Otherwise select the supported option
+from A-D. Do not abstain merely because complete certainty is impossible
+or a term is unfamiliar. Match the level of judgment the question requests.
